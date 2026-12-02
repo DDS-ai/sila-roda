@@ -1,0 +1,163 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Что пока скрыто — второй том — Кровь дракона</title>
+<link rel="stylesheet" href="style.css">
+<style id="demo-eng">
+/* ДЕМО 02.12.2026 — вовлечение (демо_вовлечение.py) */
+.kin{max-width:1180px;margin:28px auto 6px;padding:22px 24px;border-radius:14px;background:#fbf8f1;border:1px solid var(--rule,#d8cfbf);box-shadow:0 8px 22px rgba(46,42,36,.08)}
+.kin h2{font:400 28px Oswald,"Arial Narrow",sans-serif;letter-spacing:.03em;margin:0 0 4px;text-transform:uppercase}
+.kin p{margin:0 0 12px;color:var(--ink-2,#4a443b)}
+.kin .pairs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.kin .pairs a{font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;border:1px solid #c9bda8;color:#2e2a24;text-decoration:none;background:#fff}
+.kin .pairs a:hover{background:#2e2a24;color:#fff}
+.kin form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kin select{font:16px "PT Sans Narrow",sans-serif;padding:9px 10px;border-radius:9px;border:1px solid #c9bda8;background:#fff;max-width:100%}
+.kin button,.cta a,.eggm a.go{font:700 16px "PT Sans Narrow",sans-serif;padding:10px 16px;border-radius:10px;border:0;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;
+  background:radial-gradient(120% 140% at 85% 10%,#3d5a78 0%,#1d2b3c 60%,#121a24 100%);box-shadow:0 2px 0 #0b1118,0 8px 18px rgba(18,26,36,.25)}
+.kin .eggs{margin-top:14px;font:15px "PT Sans Narrow",sans-serif;color:#8A5A2B}
+.cta{margin:34px 0 10px;padding:18px 20px;border-radius:12px;background:#f3ecdd;border-left:4px solid #8A5A2B}
+.cta p{margin:0 0 10px}
+.egg{display:inline-block;width:26px;height:30px;margin:0 4px;vertical-align:-6px;border:0;padding:0;cursor:pointer;background:transparent;opacity:.82;transition:transform .2s,opacity .2s}
+.egg img{width:100%;height:100%;object-fit:contain;filter:sepia(.35) drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+.egg:hover{transform:rotate(-12deg) scale(1.15);opacity:1}
+.egg.got{opacity:.28;cursor:default;transform:none}
+#eggc{position:fixed;left:14px;bottom:14px;z-index:90;display:none;font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;background:#2e2a24;color:#f4f1e8;box-shadow:0 6px 16px rgba(0,0,0,.25);text-decoration:none}
+#eggc.on{display:block}
+.eggm{position:fixed;inset:0;z-index:210;background:rgba(18,16,12,.6);display:flex;align-items:center;justify-content:center;padding:16px}
+.eggm div{max-width:440px;background:#fbf8f1;border-radius:14px;padding:22px 22px 18px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.eggm img{width:90px;height:auto;margin-bottom:6px}
+.eggm b{display:block;font:400 24px Oswald,"Arial Narrow",sans-serif;margin-bottom:6px}
+.eggm button.x{margin-top:12px;background:none;border:0;color:#6b6357;font:15px "PT Sans Narrow",sans-serif;cursor:pointer}
+.prog{margin:2px 0 12px;font:13px "PT Sans Narrow",sans-serif;color:#6b6357}
+.prog i{display:block;height:4px;border-radius:2px;background:#e6dccb;margin-top:4px;overflow:hidden}
+.prog i s{display:block;height:100%;background:#8A5A2B;width:0}
+.toc a.rd::after,.tiles a.rd b::after{content:" ✓";color:#8A5A2B;font-weight:700}
+.toc a.nw::after,.tiles a.nw b::after{content:" · новое";color:#b0472e;font:700 12px "PT Sans Narrow",sans-serif}
+@media (max-width:979px){#eggc{bottom:74px}}
+</style></head><body><header class="mbar"><a class="mhome" href="index.html">Кровь дракона</a><a class="muni" href="vselennaya.html">Вселенная</a><button class="mtoc" type="button">☰ Главы</button></header>
+<div class="site"><nav class="toc"><a class="home" href="index.html">Кровь дракона</a>
+<a class="uni" href="vselennaya.html"><b>Вселенная рода</b><span>древо — открыть и путешествовать</span></a>
+<a href="glava-00.html">Посвящение</a>
+<a href="glava-01.html">Кровь дракона — коротко</a>
+<a href="glava-02.html">Завоеватели и Миротворец</a>
+<a href="glava-03.html">Пляска драконов</a>
+<a href="glava-04.html">Великие бастарды</a>
+<a href="glava-05.html">От Эгга до Летнего Замка</a>
+<a href="glava-05a.html">Места рода</a>
+<a href="glava-05b.html">Хроника — род и эпоха</a>
+<a href="glava-06.html">Ваша линия</a>
+<a href="glava-07.html">Загадки рода</a>
+<a href="glava-07a.html">Интересные факты и любопытные гипотезы</a>
+<a href="glava-08.html" class=on>Что пока скрыто — второй том</a>
+<a href="glava-09.html">Как читать документ</a>
+<a href="glava-10.html">Словарик</a>
+<a href="litsa.html">Лица рода</a></nav><main class="chapter"><h1>Что пока скрыто — второй том</h1>
+<p class="sub">Открытые вопросы рода: что неизвестно, почему и где может лежать ответ</p><details class="secs"><summary>Разделы главы (5)</summary><a href="#" data-to="r1">Что уже удалось закрыть</a><a href="#" data-to="r2">Загадки родства</a><a href="#" data-to="r3">Пробелы в датах</a><a href="#" data-to="r4">Что случилось на самом деле</a><a href="#" data-to="r5">Как это устроено в настоящей книге</a></details>
+<p>Эта книга собрана по хроникам, которые известны сегодня. В них есть пробелы и споры, и мы их не закрываем догадкой. Здесь все открытые вопросы собраны в одном месте. В настоящей книге на этом месте стоит план второго тома: какие архивы запросить, что спросить у родных.</p>
+<p>Для Вестероса «архивы» — это ещё не вышедшие книги Мартина. Ответы на часть вопросов, возможно, дадут они.</p>
+<h2 id="r1">Что уже удалось закрыть</h2>
+<p>Пока собиралась книга, часть вопросов первого круга решилась:</p>
+<ul>
+<li><strong>Почему у вашей матери «нет предков» во «Вселенной рода».</strong> Она и ваш отец — брат и сестра, их родители одни и те же люди. В древе общие предки показаны один раз, и теперь об этом сказано у вашей матери и в вашей карточке.</li>
+<li><strong>Тёзки.</strong> Королям в древе даны номера правлений, как в хрониках: Эйегон I, II, III и так далее. Иначе десять Эйегонов было не различить.</li>
+<li><strong>Годы 298–299.</strong> Гибель Визериса, смерть <a class="gl" href="glava-10.html#khal">кхала</a> Дрого, рождение Рейего и появление драконов хроника точнее не датирует. В книге стоит «298–299».</li>
+</ul>
+<h2 id="r2">Загадки родства</h2>
+<div class="tblwrap"><table>
+<thead>
+<tr>
+<th>Что неизвестно</th>
+<th>Что говорят источники</th>
+<th>Где может быть ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="Что неизвестно">Кто родители Джона <a class="gl" href="glava-10.html#bastard">Сноу</a></td><td data-label="Что говорят источники">Эддард называет Джона своим бастардом, а о матери говорит одно имя — Вилла; читатели выводят, что он сын Рейегара и Лианны <span class="badge b-no">гипотеза</span></td><td data-label="Где может быть ответ">Следующие книги цикла</td></tr>
+<tr><td data-label="Что неизвестно">Кто такой Молодой Гриф</td><td data-label="Что говорят источники">Варис утверждает, что погиб подменыш, а этот юноша — сын Рейегара; подтверждения нет</td><td data-label="Где может быть ответ">Следующие книги цикла</td></tr>
+<tr><td data-label="Что неизвестно">Отец сыновей Рейениры</td><td data-label="Что говорят источники">Официально — Лейнор Веларион; при дворе называли Харвина Стронга</td><td data-label="Где может быть ответ">Хроника оставляет спор открытым</td></tr>
+<tr><td data-label="Что неизвестно">Отец Дейерона II</td><td data-label="Что говорят источники">Официально — Эйегон IV; молва называла Эймона Рыцаря-Дракона</td><td data-label="Где может быть ответ">Хроника оставляет спор открытым</td></tr>
+<tr><td data-label="Что неизвестно">Отец Ориса Баратеона и имя его матери</td><td data-label="Что говорят источники">Молва — бастард лорда Эйериона; мать неизвестна</td><td data-label="Где может быть ответ">Хроника оставляет спор открытым</td></tr>
+<tr><td data-label="Что неизвестно">Отец Аддама и Алина из Халла</td><td data-label="Что говорят источники">Называли то Лейнора, то лорда Корлиса</td><td data-label="Где может быть ответ">В древе указана только мать</td></tr>
+<tr><td data-label="Что неизвестно">Отец Мейелиса <a class="gl" href="glava-10.html#blekfayry">Блэкфайра</a></td><td data-label="Что говорят источники">В книгах не назван; поэтому в древе он стоит отдельно от рода</td><td data-label="Где может быть ответ" class="empty">—</td></tr>
+</tbody>
+</table></div>
+<h2 id="r3">Пробелы в датах</h2>
+<div class="tblwrap"><table>
+<thead>
+<tr>
+<th>Что неизвестно</th>
+<th>Почему</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="Что неизвестно">Годы рождения Эйегона, Висеньи и Рейенис</td><td data-label="Почему">Они родились <a class="gl" href="glava-10.html#schet-let-ot-zavoevaniya">до Завоевания</a>, а хроники этих дат не дают</td></tr>
+<tr><td data-label="Что неизвестно">Годы рождения многих людей, в том числе ваших родителей, детей Мейекара и Эйегона V, большинства Великих Бастардов</td><td data-label="Почему">Даты рассчитаны по косвенным упоминаниям и стоят со словом «около»</td></tr>
+<tr><td data-label="Что неизвестно">Годы смерти Вейегона и Сейеры, детей Джейехериса I</td><td data-label="Почему">В хрониках не названы</td></tr>
+<tr><td data-label="Что неизвестно">Точный год Поля Огня</td><td data-label="Почему">Хроника говорит «около 2 года до Завоевания»</td></tr>
+<tr><td data-label="Что неизвестно">В каком году вы взяли Миэрин</td><td data-label="Почему">В прочитанных источниках год прямо не назван</td></tr>
+</tbody>
+</table></div>
+<h2 id="r4">Что случилось на самом деле</h2>
+<div class="tblwrap"><table>
+<thead>
+<tr>
+<th>Вопрос</th>
+<th>Что известно</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="Вопрос">Что произошло в Летнем Замке в 259 году</td><td data-label="Что известно">От письма <a class="gl" href="glava-10.html#meyster">мейстера</a> дошли обрывки: семь яиц, <a class="gl" href="glava-10.html#dikiy-ogon-i-piromanty">пироманты</a>, дикий огонь</td></tr>
+<tr><td data-label="Вопрос">Кто убил Мейегора на <a class="gl" href="glava-10.html#zheleznyy-tron">Железном троне</a></td><td data-label="Что известно">Версий несколько, ответа нет</td></tr>
+<tr><td data-label="Вопрос">Выжил ли Деймон после битвы над Божьим Оком</td><td data-label="Что известно">Тело не нашли; певцы говорят, что выжил, историки отвергают</td></tr>
+<tr><td data-label="Вопрос">Сколько людей погибло, удерживая <a class="gl" href="glava-10.html#dorn">Дорн</a></td><td data-label="Что известно">Мейстер и Бенджен Старк называют разные числа</td></tr>
+<tr><td data-label="Вопрос">Как выглядела Башня Радости</td><td data-label="Что известно">В книгах сказано только, что башня круглая; больше о её облике ничего нет</td></tr>
+</tbody>
+</table></div>
+<h2 id="r5">Как это устроено в настоящей книге</h2>
+<p>В книге о вашей семье здесь будет таблица с тремя столбцами: что ищем, в каком архиве или фонде это может лежать и что может рассказать семья. По этой таблице можно заказать второй том или самим написать запрос в архив.</p>
+<h3>Источники главы</h3>
+<ol>
+<li>Главы этой книги, разделы «Что пока скрыто».</li>
+<li>Древо этой книги и его проверка «Семейным архивом».</li>
+</ol><div class="cta"><p>В книге о вашей семье на этом месте будет история ваших предков — с документами, фотографиями и такой же «Вселенной рода».</p><a href="https://bioha.ru/rod" target="_blank" rel="noopener">Хочу такую книгу о своей семье →</a></div><div class="pn"><a href="glava-07a.html">← Интересные факты и любопытные гипотезы</a><a href="glava-09.html">Как читать документ →</a></div>
+<footer><a href="https://bioha.ru/">Семейный архив · демонстрационный пример по книгам Дж. Мартина, не связан с правообладателями · bioha.ru</a></footer></main></div><nav class="bbar" aria-label="Листать"><a href="glava-07a.html" title="Интересные факты и любопытные гипотезы">← Интересные факты…</a><a class="up" href="#" aria-label="Наверх">↑</a><a href="glava-09.html" title="Как читать документ">Как читать докуме… →</a></nav><div id="lb" role="dialog" aria-label="Снимок"><button class="x" type="button" aria-label="Закрыть">×</button><img alt=""><div class="hint">Нажмите на снимок, чтобы увеличить</div></div><script>(function(){
+var b=document.body,t=document.querySelector('.mtoc');
+if(t)t.addEventListener('click',function(){b.classList.toggle('tocopen');t.textContent=b.classList.contains('tocopen')?'✕ Закрыть':'☰ Главы'});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.secs a,.bbar a.up');if(!a)return;e.preventDefault();
+ if(a.classList.contains('up')){window.scrollTo({top:0,behavior:'smooth'});return}
+ var el=document.getElementById(a.getAttribute('data-to'));if(el){el.scrollIntoView({behavior:'smooth'});a.closest('details').open=false}},true);
+var lb=document.getElementById('lb');if(!lb)return;var li=lb.querySelector('img');
+document.addEventListener('click',function(e){var im=e.target;if(im.tagName!=='IMG'||!im.closest('.chapter figure, .cover-row figure'))return;
+ if(im.closest('a'))return;e.preventDefault();li.src=im.currentSrc||im.src;lb.classList.remove('big');lb.classList.add('on');b.style.overflow='hidden'},false);
+li.addEventListener('click',function(e){e.stopPropagation();var r=li.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;
+ lb.classList.toggle('big');if(lb.classList.contains('big')){lb.scrollLeft=li.offsetWidth*fx-innerWidth/2;lb.scrollTop=li.offsetHeight*fy-innerHeight/2}});
+function close(){lb.classList.remove('on','big');b.style.overflow=''}
+lb.querySelector('.x').addEventListener('click',close);lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();</script>
+<script id="demo-eng-js">(function(){
+/* ДЕМО 02.12.2026 — прогресс чтения, «новое», семь яиц. Только localStorage: без аккаунтов и счётчиков. */
+function g(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+function s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var here=location.pathname.split('/').pop()||'index.html',isCh=/^glava-|^litsa/.test(here)&&here!=='glava-sem-yaic.html';
+var links=[].slice.call(document.querySelectorAll('.toc a[href^="glava-"],.toc a[href="litsa.html"],.tiles a[href^="glava-"],.tiles a[href="litsa.html"]'));
+var all=[];links.forEach(function(a){var h=a.getAttribute('href');if(all.indexOf(h)<0)all.push(h)});
+var read=g('kd-read',[]),known=g('kd-known',null);
+function paint(){links.forEach(function(a){var h=a.getAttribute('href');a.classList.toggle('rd',read.indexOf(h)>=0);a.classList.toggle('nw',!!known&&known.indexOf(h)<0&&read.indexOf(h)<0)});
+  var n=all.filter(function(h){return read.indexOf(h)>=0}).length;[].forEach.call(document.querySelectorAll('.prog'),function(p){p.firstChild.nodeValue='Прочитано '+n+' из '+all.length;p.querySelector('s').style.width=(all.length?100*n/all.length:0)+'%'})}
+var toc=document.querySelector('.toc');if(toc&&!toc.querySelector('.prog')){var p=document.createElement('div');p.className='prog';p.appendChild(document.createTextNode(''));p.appendChild(document.createElement('i')).appendChild(document.createElement('s'));var u=toc.querySelector('a.uni');toc.insertBefore(p,u?u.nextSibling:toc.firstChild.nextSibling)}
+paint();if(known===null||all.length)setTimeout(function(){s('kd-known',all.length?all:(known||[]))},1500);
+if(isCh){var done=false;function mark(){if(done)return;done=true;if(read.indexOf(here)<0){read.push(here);s('kd-read',read);paint()}}
+  setTimeout(mark,25000);addEventListener('scroll',function(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>.7)mark()},{passive:true})}
+/* яйца */
+var got=g('kd-eggs',[]),N=7,c=document.createElement('a');c.id='eggc';c.href='#';document.body.appendChild(c);
+function cnt(){c.textContent='🥚 '+got.length+' из '+N+(got.length>=N?' · скрытая глава →':'');c.classList.toggle('on',got.length>0);c.href=got.length>=N?'glava-sem-yaic.html':'#';
+  [].forEach.call(document.querySelectorAll('.kin .eggs b'),function(b){b.textContent=got.length})}
+c.addEventListener('click',function(e){if(got.length<N){e.preventDefault();modal('Ищите дальше','Найдено '+got.length+' из '+N+'. Яйца спрятаны в главах книги и в «Лицах рода» — маленький рисунок прямо в тексте.',false)}});
+function modal(t,txt,win){var m=document.createElement('div');m.className='eggm';m.innerHTML='<div><img src="img/yaytso-ikonka.png" alt=""><b>'+t+'</b><p>'+txt+'</p>'+(win?'<a class="go" href="glava-sem-yaic.html">Открыть скрытую главу</a><br>':'')+'<button class="x" type="button">Закрыть</button></div>';
+  document.body.appendChild(m);m.addEventListener('click',function(e){if(e.target===m||e.target.classList.contains('x'))m.remove()})}
+[].forEach.call(document.querySelectorAll('.egg'),function(b){var k=b.getAttribute('data-egg');if(got.indexOf(k)>=0)b.classList.add('got');
+  b.addEventListener('click',function(){if(got.indexOf(k)>=0)return;got.push(k);s('kd-eggs',got);b.classList.add('got');cnt();
+    if(got.length>=N)modal('Все семь яиц!','Вы нашли все драконьи яйца. Для вас открыта скрытая глава — о том, почему их было семь.',true);
+    else modal('Драконье яйцо '+got.length+' из '+N,'В книге спрятано ещё '+(N-got.length)+'. Найдёте все — откроется скрытая глава.',false)})});
+cnt();
+})();</script></body></html>

@@ -1,0 +1,187 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Хроника — род и эпоха — Кровь дракона</title>
+<link rel="stylesheet" href="style.css">
+<style id="demo-eng">
+/* ДЕМО 02.12.2026 — вовлечение (демо_вовлечение.py) */
+.kin{max-width:1180px;margin:28px auto 6px;padding:22px 24px;border-radius:14px;background:#fbf8f1;border:1px solid var(--rule,#d8cfbf);box-shadow:0 8px 22px rgba(46,42,36,.08)}
+.kin h2{font:400 28px Oswald,"Arial Narrow",sans-serif;letter-spacing:.03em;margin:0 0 4px;text-transform:uppercase}
+.kin p{margin:0 0 12px;color:var(--ink-2,#4a443b)}
+.kin .pairs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.kin .pairs a{font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;border:1px solid #c9bda8;color:#2e2a24;text-decoration:none;background:#fff}
+.kin .pairs a:hover{background:#2e2a24;color:#fff}
+.kin form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kin select{font:16px "PT Sans Narrow",sans-serif;padding:9px 10px;border-radius:9px;border:1px solid #c9bda8;background:#fff;max-width:100%}
+.kin button,.cta a,.eggm a.go{font:700 16px "PT Sans Narrow",sans-serif;padding:10px 16px;border-radius:10px;border:0;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;
+  background:radial-gradient(120% 140% at 85% 10%,#3d5a78 0%,#1d2b3c 60%,#121a24 100%);box-shadow:0 2px 0 #0b1118,0 8px 18px rgba(18,26,36,.25)}
+.kin .eggs{margin-top:14px;font:15px "PT Sans Narrow",sans-serif;color:#8A5A2B}
+.cta{margin:34px 0 10px;padding:18px 20px;border-radius:12px;background:#f3ecdd;border-left:4px solid #8A5A2B}
+.cta p{margin:0 0 10px}
+.egg{display:inline-block;width:26px;height:30px;margin:0 4px;vertical-align:-6px;border:0;padding:0;cursor:pointer;background:transparent;opacity:.82;transition:transform .2s,opacity .2s}
+.egg img{width:100%;height:100%;object-fit:contain;filter:sepia(.35) drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+.egg:hover{transform:rotate(-12deg) scale(1.15);opacity:1}
+.egg.got{opacity:.28;cursor:default;transform:none}
+#eggc{position:fixed;left:14px;bottom:14px;z-index:90;display:none;font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;background:#2e2a24;color:#f4f1e8;box-shadow:0 6px 16px rgba(0,0,0,.25);text-decoration:none}
+#eggc.on{display:block}
+.eggm{position:fixed;inset:0;z-index:210;background:rgba(18,16,12,.6);display:flex;align-items:center;justify-content:center;padding:16px}
+.eggm div{max-width:440px;background:#fbf8f1;border-radius:14px;padding:22px 22px 18px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.eggm img{width:90px;height:auto;margin-bottom:6px}
+.eggm b{display:block;font:400 24px Oswald,"Arial Narrow",sans-serif;margin-bottom:6px}
+.eggm button.x{margin-top:12px;background:none;border:0;color:#6b6357;font:15px "PT Sans Narrow",sans-serif;cursor:pointer}
+.prog{margin:2px 0 12px;font:13px "PT Sans Narrow",sans-serif;color:#6b6357}
+.prog i{display:block;height:4px;border-radius:2px;background:#e6dccb;margin-top:4px;overflow:hidden}
+.prog i s{display:block;height:100%;background:#8A5A2B;width:0}
+.toc a.rd::after,.tiles a.rd b::after{content:" ✓";color:#8A5A2B;font-weight:700}
+.toc a.nw::after,.tiles a.nw b::after{content:" · новое";color:#b0472e;font:700 12px "PT Sans Narrow",sans-serif}
+@media (max-width:979px){#eggc{bottom:74px}}
+</style></head><body><header class="mbar"><a class="mhome" href="index.html">Кровь дракона</a><a class="muni" href="vselennaya.html">Вселенная</a><button class="mtoc" type="button">☰ Главы</button></header>
+<div class="site"><nav class="toc"><a class="home" href="index.html">Кровь дракона</a>
+<a class="uni" href="vselennaya.html"><b>Вселенная рода</b><span>древо — открыть и путешествовать</span></a>
+<a href="glava-00.html">Посвящение</a>
+<a href="glava-01.html">Кровь дракона — коротко</a>
+<a href="glava-02.html">Завоеватели и Миротворец</a>
+<a href="glava-03.html">Пляска драконов</a>
+<a href="glava-04.html">Великие бастарды</a>
+<a href="glava-05.html">От Эгга до Летнего Замка</a>
+<a href="glava-05a.html">Места рода</a>
+<a href="glava-05b.html" class=on>Хроника — род и эпоха</a>
+<a href="glava-06.html">Ваша линия</a>
+<a href="glava-07.html">Загадки рода</a>
+<a href="glava-07a.html">Интересные факты и любопытные гипотезы</a>
+<a href="glava-08.html">Что пока скрыто — второй том</a>
+<a href="glava-09.html">Как читать документ</a>
+<a href="glava-10.html">Словарик</a>
+<a href="litsa.html">Лица рода</a></nav><main class="chapter"><h1>Хроника — род и эпоха</h1>
+<p class="sub">Ваша семья на фоне истории королевства — год за годом</p>
+<p>Во втором столбце — события вашей семьи, в третьем — что в те же годы происходило с местами и королевством. Годы отсчитаны <a class="gl" href="glava-10.html#schet-let-ot-zavoevaniya">от Завоевания</a>. Где хроники называют год приблизительно или расходятся, так и сказано.</p>
+<div class="tblwrap"><table>
+<thead>
+<tr>
+<th>Год</th>
+<th>Семья</th>
+<th>Место и эпоха</th>
+<th>Источник</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="Год">114 до З.</td><td data-label="Семья">Деве Дейенис снится гибель Валирии; её отец Эйенар перевозит семью и драконов на Драконий Камень <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха" class="empty">—</td><td data-label="Источник">«Мир льда и пламени»; «Пламя и кровь»</td></tr>
+<tr><td data-label="Год">102 до З.</td><td data-label="Семья" class="empty">—</td><td data-label="Место и эпоха"><a class="gl" href="glava-10.html#rok-valirii">Рок Валирии</a>; Таргариены — единственные <a class="gl" href="glava-10.html#drakon-i-vladyki">драконьи владыки</a>, кто его пережил</td><td data-label="Источник">«Мир льда и пламени»</td></tr>
+<tr><td data-label="Год">2 до З.</td><td data-label="Семья">Эйегон с сёстрами Висеньей и Рейенис высаживается в устье Черноводной; первое коронование в деревянном форте <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Начало Завоевания; Харренхолл сожжён, Харрен Чёрный гибнет</td><td data-label="Источник">«Мир льда и пламени»</td></tr>
+<tr><td data-label="Год">около 2 до З.</td><td data-label="Семья">Эйегон, Висенья и Рейенис на трёх драконах сжигают войско двух королей <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Поле Огня: пресекается дом Гарденеров, Ланнистеры склоняются</td><td data-label="Источник">«Мир льда и пламени»</td></tr>
+<tr><td data-label="Год">1</td><td data-label="Семья">Помазание Эйегона в Звёздной <a class="gl" href="glava-10.html#septon-septa-verhovnyy-septon">септе</a> Староместа <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">От этого дня ведётся счёт лет</td><td data-label="Источник">«Мир льда и пламени»; «Пир стервятников»</td></tr>
+<tr><td data-label="Год">26</td><td data-label="Семья" class="empty">—</td><td data-label="Место и эпоха">Королевская Гавань обнесена стенами с семью воротами</td><td data-label="Источник">«Мир льда и пламени»</td></tr>
+<tr><td data-label="Год">35–37</td><td data-label="Семья">Эйегон I начинает <a class="gl" href="glava-10.html#krasnyy-zamok">Красный Замок</a>, возвращается на Драконий Камень и умирает там в 37 году <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха" class="empty">—</td><td data-label="Источник">«Пламя и кровь»</td></tr>
+<tr><td data-label="Год">42</td><td data-label="Семья">Умирает Эйнис I; королём становится его брат Мейегор <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Восстание Веры; Мейегор сжигает септу на холме Рейенис</td><td data-label="Источник">«Пламя и кровь»</td></tr>
+<tr><td data-label="Год">45</td><td data-label="Семья" class="empty">—</td><td data-label="Место и эпоха">Красный Замок достроен, начато <a class="gl" href="glava-10.html#drakon-e-logovo">Драконье Логово</a></td><td data-label="Источник">«Мир льда и пламени»; «Пламя и кровь»</td></tr>
+<tr><td data-label="Год">48</td><td data-label="Семья">Мейегора находят мёртвым на <a class="gl" href="glava-10.html#zheleznyy-tron">Железном троне</a>; кто его убил, неизвестно <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха" class="empty">—</td><td data-label="Источник">«Пламя и кровь»</td></tr>
+<tr><td data-label="Год">55</td><td data-label="Семья" class="empty">—</td><td data-label="Место и эпоха">Драконье Логово достроено при Джейехерисе I</td><td data-label="Источник">«Пламя и кровь»</td></tr>
+<tr><td data-label="Год">101</td><td data-label="Семья"><a class="gl" href="glava-10.html#velikiy-sovet">Великий совет</a> в Харренхолле выбирает наследником Визериса, будущего Визериса I <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Мужская линия поставлена выше женской</td><td data-label="Источник">«Пламя и кровь»</td></tr>
+<tr><td data-label="Год">129–131</td><td data-label="Семья"><a class="gl" href="glava-10.html#plyaska-drakonov">Пляска драконов</a>: Рейенира против Эйегона II <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Война внутри дома Таргариенов</td><td data-label="Источник">«Пламя и кровь»</td></tr>
+<tr><td data-label="Год">130</td><td data-label="Семья">Над Божьим Оком гибнут принцы Деймон и Эймонд <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Толпа штурмует Драконье Логово, купол рушится</td><td data-label="Источник">«Пламя и кровь»</td></tr>
+<tr><td data-label="Год">157–161</td><td data-label="Семья">Дейерон I Юный Дракон покоряет <a class="gl" href="glava-10.html#dorn">Дорн</a> и гибнет на переговорах <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Дорн восстаёт через две недели после покорения</td><td data-label="Источник">«Мир льда и пламени»</td></tr>
+<tr><td data-label="Год">187</td><td data-label="Семья">Принцесса Дейенерис выходит за принца Марона Мартелла <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Дорн входит в королевство миром; основан Летний Замок</td><td data-label="Источник">«Мир льда и пламени»</td></tr>
+<tr><td data-label="Год">196</td><td data-label="Семья">Дейемон <a class="gl" href="glava-10.html#blekfayry">Блэкфайр</a> и его сыновья-близнецы гибнут на Багряном Поле <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Первое восстание Блэкфайров разбито</td><td data-label="Источник">«Присяжный рыцарь»</td></tr>
+<tr><td data-label="Год">209</td><td data-label="Семья">От мора умирают король Дейерон II и принцы Валарр и Матарис <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха"><a class="gl" href="glava-10.html#velikiy-vesenniy-mor">Великий весенний мор</a>: в столице умирают четверо из десяти</td><td data-label="Источник">«Присяжный рыцарь»</td></tr>
+<tr><td data-label="Год">233</td><td data-label="Семья">Великий совет выбирает Эгга — Эйегона V <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Эйенис Блэкфайр казнён, Бринден <a class="gl" href="glava-10.html#bastard">Риверс</a> уходит на Стену</td><td data-label="Источник">«Мир льда и пламени»</td></tr>
+<tr><td data-label="Год">259</td><td data-label="Семья">Гибнут Эйегон V и принц Дункан; в тот же день рождается Рейегар <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Пожар Летнего Замка</td><td data-label="Источник">«Мир льда и пламени»; «Пир стервятников»</td></tr>
+<tr><td data-label="Год">281</td><td data-label="Семья">Рейегар побеждает на турнире и увенчивает Лианну Старк <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Турнир в Харренхолле, «год ложной весны»</td><td data-label="Источник">«Буря мечей»; «Мир льда и пламени»</td></tr>
+<tr><td data-label="Год">283</td><td data-label="Семья">Рейегар гибнет на Трезубце; ваш отец убит в тронном зале; убиты Элия и её дети <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Конец восстания Роберта, на трон всходит Роберт Баратеон</td><td data-label="Источник">«Игра престолов»; «Буря мечей»</td></tr>
+<tr><td data-label="Год">284</td><td data-label="Семья">Вы рождаетесь на Драконьем Камне, ваша мать умирает родами <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Буря топит остатки флота</td><td data-label="Источник">«Игра престолов»</td></tr>
+<tr><td data-label="Год">298–299</td><td data-label="Семья">Гибнут Визерис и <a class="gl" href="glava-10.html#khal">кхал</a> Дрого; ваш сын Рейего рождается мёртвым; из погребального костра вы выходите с тремя драконами <span class="badge b-ok">факт</span></td><td data-label="Место и эпоха">Первые живые драконы со 153 года</td><td data-label="Источник">«Игра престолов»</td></tr>
+</tbody>
+</table></div>
+<p>Год 284 хроника прямо не называет, его выводят из других мест книг. События «Игры престолов» приходятся на 298–299 годы, и точнее хроника их не датирует.</p><button class="egg" type="button" data-egg="5" title="Драконье яйцо" aria-label="Драконье яйцо"><img src="img/yaytso-ikonka.png" alt=""></button>
+<h2 id="r1">События в картинах</h2>
+<h3>Поле Огня</h3>
+<p>Против Эйегона вышли два короля, Мерн Гарденер и Лорен Ланнистер, с войском в 55 тысяч человек. У Эйегона было впятеро меньше <span class="badge b-ok">факт</span>. Когда рыцари начали ломать строй, Эйегон, Висенья и Рейенис поднялись на Балерионе, Вхагар и Мераксес и подожгли сухое поле. Единственный раз за Завоевание все три дракона вышли в бой вместе <span class="badge b-ok">факт</span>. Мерн погиб с сыновьями, и его дом пресёкся. Лорен сдался на следующий день <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-pole-ognya.jpg" alt="Поле после битвы · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Поле после битвы · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Помазание в Староместе</h3>
+<p>Верховный септон семь дней молился взаперти. Говорят, ему было видение: Староместо сгорит, если воспротивится. Ворота открыли, и через три дня Эйегона помазали в Звёздной септе <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-koronaciya.jpg" alt="Площадь у септы в день помазания · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Площадь у септы в день помазания · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Над Божьим Оком</h3>
+<p>Принц Деймон тринадцать дней ждал племянника в Харренхолле. Эймонд прилетел на Вхагар на четырнадцатый день, на закате. Караксес вцепился Вхагар в шею, и драконы рухнули в озеро <span class="badge b-ok">факт</span>. По рассказу, в падении Деймон вонзил меч Тёмная Сестра в пустую глазницу Эймонда. Погибли оба принца и оба дракона. Тело Деймона так и не нашли <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-bozh-e-oko.jpg" alt="Озеро Божье Око · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Озеро Божье Око · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Штурм Драконьего Логова</h3>
+<p>В 130 году проповедник убедил толпу, что спасение города — в смерти драконов. Тысячи людей ворвались в Логово <span class="badge b-ok">факт</span>. Сын Рейениры Джоффри взлетел на драконихе матери, сорвался и погиб <span class="badge b-ok">факт</span>. Одна из дракониц порвала цепи и врезалась в купол, половина купола обрушилась <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-shturm-logova.jpg" alt="Ночь штурма · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Ночь штурма · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Багряное Поле</h3>
+<p>Бринден Риверс со своими лучниками занял гребень над полем. Его стрелы убили Дейемона Блэкфайра и обоих его сыновей <span class="badge b-ok">факт</span>. Удар принца Бейелора в тыл мятежникам решил битву. Погибли десять тысяч человек <span class="badge b-ok">факт</span>. Эйегор Риверс, Жгучий Клинок, бежал за море, и мятежи Блэкфайров продолжились <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-bagryanoe-pole.jpg" alt="Поле у реки после битвы · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Поле у реки после битвы · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Пожар Летнего Замка</h3>
+<p>Эйегон V собрал близких праздновать скорое рождение правнука, ребёнка Эйериса и Рейеллы <span class="badge b-ok">факт</span>. Замок сгорел. Сир Барристан Селми вспоминает о колдовстве, огне и горе <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-pozhar-letnego-zamka.jpg" alt="Ночной пожар на холме · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Ночной пожар на холме · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Турнир в Харренхолле</h3>
+<p>Турнир устроил лорд Уолтер Уэнт. Он шёл десять дней и был величайшим в своё время <span class="badge b-ok">факт</span>. Ходили слухи, что настоящим устроителем был Рейегар и что он хотел собрать лордов против безумия отца. Это только слух. Рейегар победил всех, последним — сира Барристана Селми, и положил венок из голубых зимних роз на колени Лианне Старк, а не своей жене Элии <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-turnir-harrenholl.jpg" alt="Ристалище под башнями Харренхолла · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Ристалище под башнями Харренхолла · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Рубиновый брод</h3>
+<p>Роберт и Рейегар сошлись посреди брода на Трезубце. Боевой молот Роберта проломил Рейегару грудь, и рубины с его доспеха рассыпались в воду. С тех пор это место зовут Рубиновым бродом <span class="badge b-ok">факт</span>. Армия без вождя бежала к столице <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-trezubec.jpg" alt="Брод на Трезубце · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Брод на Трезубце · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Драконы из пепла</h3>
+<p>После смерти кхала Дрого вы сложили ему погребальный костёр. Наутро вас нашли в пепле невредимой, с тремя новорождёнными драконами <span class="badge b-ok">факт</span>.</p>
+<figure><img src="img/place-sobytie-drakony.jpg" alt="Утро после костра · художественный образ в манере старинной фотографии · «Семейный архив», 2026"><figcaption>Утро после костра · художественный образ в манере старинной фотографии · «Семейный архив», 2026</figcaption></figure>
+
+<h3>Что пока скрыто</h3>
+<ul>
+<li>Точный год Поля Огня: хроника говорит «около 2 года до Завоевания».</li>
+<li>Кто убил Мейегора на Железном троне: версий несколько, ответа нет.</li>
+<li>Сколько людей погибло, удерживая Дорн: <a class="gl" href="glava-10.html#meyster">мейстер</a> и Бенджен Старк называют разные числа.</li>
+</ul>
+<h3>Источники главы</h3>
+<ol>
+<li>Дж. Р. Р. Мартин. «Игра престолов» (1996).</li>
+<li>Дж. Р. Р. Мартин. «Буря мечей» (2000).</li>
+<li>Дж. Р. Р. Мартин. «Пир стервятников» (2005).</li>
+<li>Дж. Р. Р. Мартин. «Присяжный рыцарь» — повесть о Дунке и Эгге.</li>
+<li>Дж. Р. Р. Мартин и др. «Мир льда и пламени» (2014).</li>
+<li>Дж. Р. Р. Мартин. «Пламя и кровь» (2018).</li>
+<li>A Wiki of Ice and Fire (awoiaf.westeros.org).</li>
+</ol><div class="cta"><p>В книге о вашей семье на этом месте будет история ваших предков — с документами, фотографиями и такой же «Вселенной рода».</p><a href="https://bioha.ru/rod" target="_blank" rel="noopener">Хочу такую книгу о своей семье →</a></div><div class="pn"><a href="glava-05a.html">← Места рода</a><a href="glava-06.html">Ваша линия →</a></div>
+<footer><a href="https://bioha.ru/">Семейный архив · демонстрационный пример по книгам Дж. Мартина, не связан с правообладателями · bioha.ru</a></footer></main></div><nav class="bbar" aria-label="Листать"><a href="glava-05a.html" title="Места рода">← Места рода</a><a class="up" href="#" aria-label="Наверх">↑</a><a href="glava-06.html" title="Ваша линия">Ваша линия →</a></nav><div id="lb" role="dialog" aria-label="Снимок"><button class="x" type="button" aria-label="Закрыть">×</button><img alt=""><div class="hint">Нажмите на снимок, чтобы увеличить</div></div><script>(function(){
+var b=document.body,t=document.querySelector('.mtoc');
+if(t)t.addEventListener('click',function(){b.classList.toggle('tocopen');t.textContent=b.classList.contains('tocopen')?'✕ Закрыть':'☰ Главы'});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.secs a,.bbar a.up');if(!a)return;e.preventDefault();
+ if(a.classList.contains('up')){window.scrollTo({top:0,behavior:'smooth'});return}
+ var el=document.getElementById(a.getAttribute('data-to'));if(el){el.scrollIntoView({behavior:'smooth'});a.closest('details').open=false}},true);
+var lb=document.getElementById('lb');if(!lb)return;var li=lb.querySelector('img');
+document.addEventListener('click',function(e){var im=e.target;if(im.tagName!=='IMG'||!im.closest('.chapter figure, .cover-row figure'))return;
+ if(im.closest('a'))return;e.preventDefault();li.src=im.currentSrc||im.src;lb.classList.remove('big');lb.classList.add('on');b.style.overflow='hidden'},false);
+li.addEventListener('click',function(e){e.stopPropagation();var r=li.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;
+ lb.classList.toggle('big');if(lb.classList.contains('big')){lb.scrollLeft=li.offsetWidth*fx-innerWidth/2;lb.scrollTop=li.offsetHeight*fy-innerHeight/2}});
+function close(){lb.classList.remove('on','big');b.style.overflow=''}
+lb.querySelector('.x').addEventListener('click',close);lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();</script>
+<script id="demo-eng-js">(function(){
+/* ДЕМО 02.12.2026 — прогресс чтения, «новое», семь яиц. Только localStorage: без аккаунтов и счётчиков. */
+function g(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+function s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var here=location.pathname.split('/').pop()||'index.html',isCh=/^glava-|^litsa/.test(here)&&here!=='glava-sem-yaic.html';
+var links=[].slice.call(document.querySelectorAll('.toc a[href^="glava-"],.toc a[href="litsa.html"],.tiles a[href^="glava-"],.tiles a[href="litsa.html"]'));
+var all=[];links.forEach(function(a){var h=a.getAttribute('href');if(all.indexOf(h)<0)all.push(h)});
+var read=g('kd-read',[]),known=g('kd-known',null);
+function paint(){links.forEach(function(a){var h=a.getAttribute('href');a.classList.toggle('rd',read.indexOf(h)>=0);a.classList.toggle('nw',!!known&&known.indexOf(h)<0&&read.indexOf(h)<0)});
+  var n=all.filter(function(h){return read.indexOf(h)>=0}).length;[].forEach.call(document.querySelectorAll('.prog'),function(p){p.firstChild.nodeValue='Прочитано '+n+' из '+all.length;p.querySelector('s').style.width=(all.length?100*n/all.length:0)+'%'})}
+var toc=document.querySelector('.toc');if(toc&&!toc.querySelector('.prog')){var p=document.createElement('div');p.className='prog';p.appendChild(document.createTextNode(''));p.appendChild(document.createElement('i')).appendChild(document.createElement('s'));var u=toc.querySelector('a.uni');toc.insertBefore(p,u?u.nextSibling:toc.firstChild.nextSibling)}
+paint();if(known===null||all.length)setTimeout(function(){s('kd-known',all.length?all:(known||[]))},1500);
+if(isCh){var done=false;function mark(){if(done)return;done=true;if(read.indexOf(here)<0){read.push(here);s('kd-read',read);paint()}}
+  setTimeout(mark,25000);addEventListener('scroll',function(){var h=document.documentElement;if((h.scrollTop+innerHeight)/h.scrollHeight>.7)mark()},{passive:true})}
+/* яйца */
+var got=g('kd-eggs',[]),N=7,c=document.createElement('a');c.id='eggc';c.href='#';document.body.appendChild(c);
+function cnt(){c.textContent='🥚 '+got.length+' из '+N+(got.length>=N?' · скрытая глава →':'');c.classList.toggle('on',got.length>0);c.href=got.length>=N?'glava-sem-yaic.html':'#';
+  [].forEach.call(document.querySelectorAll('.kin .eggs b'),function(b){b.textContent=got.length})}
+c.addEventListener('click',function(e){if(got.length<N){e.preventDefault();modal('Ищите дальше','Найдено '+got.length+' из '+N+'. Яйца спрятаны в главах книги и в «Лицах рода» — маленький рисунок прямо в тексте.',false)}});
+function modal(t,txt,win){var m=document.createElement('div');m.className='eggm';m.innerHTML='<div><img src="img/yaytso-ikonka.png" alt=""><b>'+t+'</b><p>'+txt+'</p>'+(win?'<a class="go" href="glava-sem-yaic.html">Открыть скрытую главу</a><br>':'')+'<button class="x" type="button">Закрыть</button></div>';
+  document.body.appendChild(m);m.addEventListener('click',function(e){if(e.target===m||e.target.classList.contains('x'))m.remove()})}
+[].forEach.call(document.querySelectorAll('.egg'),function(b){var k=b.getAttribute('data-egg');if(got.indexOf(k)>=0)b.classList.add('got');
+  b.addEventListener('click',function(){if(got.indexOf(k)>=0)return;got.push(k);s('kd-eggs',got);b.classList.add('got');cnt();
+    if(got.length>=N)modal('Все семь яиц!','Вы нашли все драконьи яйца. Для вас открыта скрытая глава — о том, почему их было семь.',true);
+    else modal('Драконье яйцо '+got.length+' из '+N,'В книге спрятано ещё '+(N-got.length)+'. Найдёте все — откроется скрытая глава.',false)})});
+cnt();
+})();</script></body></html>
