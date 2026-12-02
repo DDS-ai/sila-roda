@@ -116,7 +116,7 @@
 
 <footer><a href="https://bioha.ru/">Семейный архив · демонстрационный пример по книгам Дж. Мартина, не связан с правообладателями · bioha.ru</a></footer></main></div><nav class="bbar" aria-label="Листать"><span></span><a class="up" href="#" aria-label="Наверх">↑</a><a href="index.html">Оглавление</a></nav><div id="lb" role="dialog" aria-label="Снимок"><button class="x" type="button" aria-label="Закрыть">×</button><img alt=""><div class="hint">Нажмите на снимок, чтобы увеличить</div></div><script>(function(){
 var b=document.body,t=document.querySelector('.mtoc');
-if(t)t.addEventListener('click',function(){b.classList.toggle('tocopen');t.textContent=b.classList.contains('tocopen')?'✕ Закрыть':'☰ Главы'});
+if(t)t.addEventListener('click',function(){var o=b.classList.toggle('tocopen');document.documentElement.classList.toggle('tocopen',o);t.textContent=o?'✕ Закрыть':'☰ Главы';var on=o&&document.querySelector('.site .toc a.on');if(on)on.scrollIntoView({block:'center'})});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.secs a,.bbar a.up');if(!a)return;e.preventDefault();
  if(a.classList.contains('up')){window.scrollTo({top:0,behavior:'smooth'});return}
  var el=document.getElementById(a.getAttribute('data-to'));if(el){el.scrollIntoView({behavior:'smooth'});a.closest('details').open=false}},true);
