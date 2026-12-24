@@ -2,25 +2,22 @@
 <title>Посвящение — Кровь дракона</title>
 <link rel="stylesheet" href="style.css">
 <style id="demo-eng">
-/* ДЕМО 02.12.2026 — вовлечение (демо_вовлечение.py) */
-.kin{max-width:1180px;margin:28px auto 6px;padding:22px 24px;border-radius:14px;background:#fbf8f1;border:1px solid var(--rule,#d8cfbf);box-shadow:0 8px 22px rgba(46,42,36,.08)}
-.kin h2{font:400 28px Oswald,"Arial Narrow",sans-serif;letter-spacing:.03em;margin:0 0 4px;text-transform:uppercase}
+/* ДЕМО 02.12.2026 — вовлечение (демо_вовлечение.py); 24.12.2026 — цвета и формы по стандарту обзора */
+.kin{max-width:1180px;margin:34px auto 6px;padding:22px 24px;border-radius:3px;background:#fbf8f1;border:1px solid var(--rule,#d8cfbf)}
+.kin h2{font:500 26px Oswald,"Arial Narrow",sans-serif;letter-spacing:.01em;margin:0 0 4px}
 .kin p{margin:0 0 12px;color:var(--ink-2,#4a443b)}
 .kin .pairs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.kin .pairs a{font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;border:1px solid #c9bda8;color:#2e2a24;text-decoration:none;background:#fff}
-.kin .pairs a:hover{background:#2e2a24;color:#fff}
+.kin .pairs a{font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:3px;border:1px solid #c9bda8;color:#2e2a24;text-decoration:none;background:#fff}
+.kin .pairs a:hover{background:#2F5240;color:#fff}
 .kin form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.kin select{font:16px "PT Sans Narrow",sans-serif;padding:9px 10px;border-radius:9px;border:1px solid #c9bda8;background:#fff;max-width:100%}
-.kin button,.cta a,.eggm a.go{font:700 16px "PT Sans Narrow",sans-serif;padding:10px 16px;border-radius:10px;border:0;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;
-  background:radial-gradient(120% 140% at 85% 10%,#3d5a78 0%,#1d2b3c 60%,#121a24 100%);box-shadow:0 2px 0 #0b1118,0 8px 18px rgba(18,26,36,.25)}
-.kin .eggs{margin-top:14px;font:15px "PT Sans Narrow",sans-serif;color:#8A5A2B}
-.cta{margin:34px 0 10px;padding:18px 20px;border-radius:12px;background:#f3ecdd;border-left:4px solid #8A5A2B}
-.cta p{margin:0 0 10px}
+.kin select{font:16px "PT Sans Narrow",sans-serif;padding:9px 10px;border-radius:3px;border:1px solid #c9bda8;background:#fff;max-width:100%}
+.kin button,.eggm a.go{font:700 16px "PT Sans Narrow",sans-serif;padding:10px 16px;border-radius:3px;border:0;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;background:#2F5240}
+/* призыв (.cta) — в _демо-стиль.css: текст без кнопки, 24.12.2026 */
 .egg{display:inline-block;width:26px;height:30px;margin:0 4px;vertical-align:-6px;border:0;padding:0;cursor:pointer;background:transparent;opacity:.82;transition:transform .2s,opacity .2s}
 .egg img{width:100%;height:100%;object-fit:contain;filter:sepia(.35) drop-shadow(0 1px 2px rgba(0,0,0,.25))}
 .egg:hover{transform:rotate(-12deg) scale(1.15);opacity:1}
 .egg.got{opacity:.28;cursor:default;transform:none}
-#eggc{position:fixed;left:14px;bottom:14px;z-index:90;display:none;font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;background:#2e2a24;color:#f4f1e8;box-shadow:0 6px 16px rgba(0,0,0,.25);text-decoration:none}
+#eggc{position:fixed;left:14px;bottom:14px;z-index:90;display:none;font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:3px;background:#1B232C;color:#f4f1e8;box-shadow:0 6px 16px rgba(0,0,0,.25);text-decoration:none}
 #eggc.on{display:block}
 .eggm{position:fixed;inset:0;z-index:210;background:rgba(18,16,12,.6);display:flex;align-items:center;justify-content:center;padding:16px}
 .eggm div{max-width:440px;background:#fbf8f1;border-radius:14px;padding:22px 22px 18px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
@@ -29,13 +26,14 @@
 .eggm button.x{margin-top:12px;background:none;border:0;color:#6b6357;font:15px "PT Sans Narrow",sans-serif;cursor:pointer}
 .prog{margin:2px 0 12px;font:13px "PT Sans Narrow",sans-serif;color:#6b6357}
 .prog i{display:block;height:4px;border-radius:2px;background:#e6dccb;margin-top:4px;overflow:hidden}
-.prog i s{display:block;height:100%;background:#8A5A2B;width:0}
-.toc a.rd::after,.tiles a.rd b::after{content:" ✓";color:#8A5A2B;font-weight:700}
-.toc a.nw::after,.tiles a.nw b::after{content:" · новое";color:#b0472e;font:700 12px "PT Sans Narrow",sans-serif}
+.prog i s{display:block;height:100%;background:#3F6B4E;width:0}
+.toc a.rd::after,.tiles a.rd b::after{content:" ✓";color:#3F6B4E;font-weight:700}
+.toc a.nw::after,.tiles a.nw b::after{content:" · новое";color:#9A5B22;font:700 12px "PT Sans Narrow",sans-serif}
 @media (max-width:979px){#eggc{bottom:74px}}
-</style></head><body><header class="mbar"><a class="mhome" href="index.html">Кровь дракона</a><a class="muni" href="vselennaya.html">Вселенная</a><button class="mtoc" type="button">☰ Главы</button></header>
+</style></head><body><header class="mbar"><a class="mhome" href="index.html">Кровь дракона</a><a class="muni" href="vselennaya.html">Вселенная</a><a class="mdv" href="drevo.html">Древо</a><button class="mtoc" type="button">☰ Главы</button></header>
 <div class="site"><nav class="toc"><a class="home" href="index.html">Кровь дракона</a>
 <a class="uni" href="vselennaya.html"><b>Вселенная рода</b><span>древо — открыть и путешествовать</span></a>
+<a class="dv" href="drevo.html">Древо по поколениям</a>
 <a href="glava-00.html" class=on>Посвящение</a>
 <a href="glava-01.html">Кровь дракона — коротко</a>
 <a href="glava-02.html">Завоеватели и Миротворец</a>

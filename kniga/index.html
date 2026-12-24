@@ -2,25 +2,22 @@
 <title>Кровь дракона — Дейенерис Таргариен</title>
 <link rel="stylesheet" href="style.css">
 <style id="demo-eng">
-/* ДЕМО 02.12.2026 — вовлечение (демо_вовлечение.py) */
-.kin{max-width:1180px;margin:28px auto 6px;padding:22px 24px;border-radius:14px;background:#fbf8f1;border:1px solid var(--rule,#d8cfbf);box-shadow:0 8px 22px rgba(46,42,36,.08)}
-.kin h2{font:400 28px Oswald,"Arial Narrow",sans-serif;letter-spacing:.03em;margin:0 0 4px;text-transform:uppercase}
+/* ДЕМО 02.12.2026 — вовлечение (демо_вовлечение.py); 24.12.2026 — цвета и формы по стандарту обзора */
+.kin{max-width:1180px;margin:34px auto 6px;padding:22px 24px;border-radius:3px;background:#fbf8f1;border:1px solid var(--rule,#d8cfbf)}
+.kin h2{font:500 26px Oswald,"Arial Narrow",sans-serif;letter-spacing:.01em;margin:0 0 4px}
 .kin p{margin:0 0 12px;color:var(--ink-2,#4a443b)}
 .kin .pairs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.kin .pairs a{font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;border:1px solid #c9bda8;color:#2e2a24;text-decoration:none;background:#fff}
-.kin .pairs a:hover{background:#2e2a24;color:#fff}
+.kin .pairs a{font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:3px;border:1px solid #c9bda8;color:#2e2a24;text-decoration:none;background:#fff}
+.kin .pairs a:hover{background:#2F5240;color:#fff}
 .kin form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.kin select{font:16px "PT Sans Narrow",sans-serif;padding:9px 10px;border-radius:9px;border:1px solid #c9bda8;background:#fff;max-width:100%}
-.kin button,.cta a,.eggm a.go{font:700 16px "PT Sans Narrow",sans-serif;padding:10px 16px;border-radius:10px;border:0;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;
-  background:radial-gradient(120% 140% at 85% 10%,#3d5a78 0%,#1d2b3c 60%,#121a24 100%);box-shadow:0 2px 0 #0b1118,0 8px 18px rgba(18,26,36,.25)}
-.kin .eggs{margin-top:14px;font:15px "PT Sans Narrow",sans-serif;color:#8A5A2B}
-.cta{margin:34px 0 10px;padding:18px 20px;border-radius:12px;background:#f3ecdd;border-left:4px solid #8A5A2B}
-.cta p{margin:0 0 10px}
+.kin select{font:16px "PT Sans Narrow",sans-serif;padding:9px 10px;border-radius:3px;border:1px solid #c9bda8;background:#fff;max-width:100%}
+.kin button,.eggm a.go{font:700 16px "PT Sans Narrow",sans-serif;padding:10px 16px;border-radius:3px;border:0;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;background:#2F5240}
+/* призыв (.cta) — в _демо-стиль.css: текст без кнопки, 24.12.2026 */
 .egg{display:inline-block;width:26px;height:30px;margin:0 4px;vertical-align:-6px;border:0;padding:0;cursor:pointer;background:transparent;opacity:.82;transition:transform .2s,opacity .2s}
 .egg img{width:100%;height:100%;object-fit:contain;filter:sepia(.35) drop-shadow(0 1px 2px rgba(0,0,0,.25))}
 .egg:hover{transform:rotate(-12deg) scale(1.15);opacity:1}
 .egg.got{opacity:.28;cursor:default;transform:none}
-#eggc{position:fixed;left:14px;bottom:14px;z-index:90;display:none;font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;background:#2e2a24;color:#f4f1e8;box-shadow:0 6px 16px rgba(0,0,0,.25);text-decoration:none}
+#eggc{position:fixed;left:14px;bottom:14px;z-index:90;display:none;font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:3px;background:#1B232C;color:#f4f1e8;box-shadow:0 6px 16px rgba(0,0,0,.25);text-decoration:none}
 #eggc.on{display:block}
 .eggm{position:fixed;inset:0;z-index:210;background:rgba(18,16,12,.6);display:flex;align-items:center;justify-content:center;padding:16px}
 .eggm div{max-width:440px;background:#fbf8f1;border-radius:14px;padding:22px 22px 18px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
@@ -29,38 +26,64 @@
 .eggm button.x{margin-top:12px;background:none;border:0;color:#6b6357;font:15px "PT Sans Narrow",sans-serif;cursor:pointer}
 .prog{margin:2px 0 12px;font:13px "PT Sans Narrow",sans-serif;color:#6b6357}
 .prog i{display:block;height:4px;border-radius:2px;background:#e6dccb;margin-top:4px;overflow:hidden}
-.prog i s{display:block;height:100%;background:#8A5A2B;width:0}
-.toc a.rd::after,.tiles a.rd b::after{content:" ✓";color:#8A5A2B;font-weight:700}
-.toc a.nw::after,.tiles a.nw b::after{content:" · новое";color:#b0472e;font:700 12px "PT Sans Narrow",sans-serif}
+.prog i s{display:block;height:100%;background:#3F6B4E;width:0}
+.toc a.rd::after,.tiles a.rd b::after{content:" ✓";color:#3F6B4E;font-weight:700}
+.toc a.nw::after,.tiles a.nw b::after{content:" · новое";color:#9A5B22;font:700 12px "PT Sans Narrow",sans-serif}
 @media (max-width:979px){#eggc{bottom:74px}}
 </style></head><body>
 <header class="board">
   <div class="board-in">
-    <p class="eyebrow">Драконий Камень · Королевская Гавань · Летний Замок · демонстрационный пример «Семейного архива»</p>
-    <h1>Кровь дракона<span class="thin">Книга рода Дейенерис Таргариен · Таргариены и связанные с ними дома</span></h1>
-    <div class="cover-row">
-      <p class="lede">Дейенерис, ваш род по прямой линии прослежен на пятнадцать поколений — от Эйериона, лорда Драконьего Камня, до вас. В древе 187 человек: короли и королевы, дети, умершие в колыбели, бастарды и ветви, ушедшие к Баратеонам, Веларионам и Мартеллам. У каждого утверждения есть источник: где хроника говорит прямо, стоит значок «факт», где это догадка — «гипотеза». Это пример: династия из книг Джорджа Мартина вместо настоящей семьи. Книга для вашей семьи устроена так же.</p>
-      <figure><img src="img/обложка-4.jpg" alt="Семья во дворе замка на Драконьем Камне — групповой снимок, художественный образ"><figcaption><b>Род на Драконьем Камне.</b> Групповой снимок нескольких поколений<span class="credit">художественный образ в манере старинной фотографии · «Семейный архив», 2026</span></figcaption></figure>
-    </div>
-    <dl class="strip">
-      <div><dt>Поколений в линии</dt><dd>15</dd></div>
-      <div><dt>Самая ранняя запись</dt><dd>до Завоевания</dd></div>
-      <div><dt>Разделов книги</dt><dd>16</dd></div>
-      <div><dt>Портретов родни</dt><dd>41</dd></div>
-      <div><dt>Человек в древе</dt><dd>187</dd></div>
-    </dl>
-    <p class="covernote" style="font-family:'PT Sans Narrow',sans-serif;font-size:14px;color:var(--muted);margin-top:10px">Пример составлен по книгам Дж. Р. Р. Мартина. Не связан с правообладателями книг и сериалов. Портреты, гербы и иллюстрации мест нарисованы для этого примера.</p>
+    <p class="eyebrow">Пример сайта рода · «Семейный архив»</p>
+    <h1>Кровь дракона<span class="thin">Сайт рода Дейенерис Таргариен</span></h1>
+    <p class="lede">Так выглядит сайт рода. Вместо настоящей семьи здесь выдуманная династия из книг Джорджа Мартина. Сайт вашей семьи устроен так же. Он читается как книга: главы о людях, древо, места.</p>
   </div>
 </header>
 
-<section class="kin" id="kin"><h2>Кто вы друг другу?</h2>
-<p>Выберите двух людей из рода — «Вселенная» покажет путь между ними и назовёт родство. Если связь держится на догадке, путь об этом предупредит.</p>
+<section class="hero" id="chelovek">
+  <span class="tin">Человек</span>
+  <h2>Дейенерис Таргариен</h2>
+  <div class="who">
+    <figure><img src="img/img-portret-deyeneris.jpg" alt="Дейенерис Таргариен — художественный образ"><figcaption>Портрет — художественный образ. На сайте вашей семьи здесь будут настоящие фотографии.</figcaption></figure>
+    <div>
+      <ul class="facts">
+        <li>Родилась на Драконьем Камне в 284 году, в бурю. Её мать, королева Рейелла, умерла родами. <span class="badge b-ok">факт</span></li>
+        <li>Её родители, Эйерис II и Рейелла, были братом и сестрой <span class="badge b-ok">факт</span>. Поэтому оба её деда — один человек, король Джейехерис II.</li>
+        <li>Прямая линия рода прослежена на четырнадцать поколений: от Эйериона, лорда Драконьего Камня, до неё.</li>
+      </ul>
+      <p class="note">Значок «факт» стоит там, где источник говорит прямо, «гипотеза» — там, где это догадка.</p>
+      <p><a class="more" href="glava-06.html">Читать главу «Ваша линия» →</a></p>
+      <p class="note">Главы написаны так, как мы пишем заказчику: «вы» в них — Дейенерис.</p>
+    </div>
+  </div>
+</section>
+
+<section class="hero" id="drevo">
+  <span class="tin">Древо</span>
+  <h2>Три поколения из четырнадцати</h2>
+  <div class="mt"><div class="row"><a href="vselennaya.html#t/@I2052@">Джейехерис II<small>дед по отцу и по матери</small></a><a href="vselennaya.html#t/@I2090@">Шейра<small>бабушка по отцу и по матери</small></a></div><div class="j"></div><div class="row"><a href="vselennaya.html#t/@I2@">Эйерис II<small>отец</small></a><a href="vselennaya.html#t/@I3@">Рейелла<small>мать</small></a></div><div class="j"></div><div class="row"><a class=me href="vselennaya.html#t/@I1@">Дейенерис<small>родилась в 284 году</small></a></div></div><p class="note">Нажмите на имя, и откроется карточка человека. В вашем древе здесь будут ваши родные.</p>
+  <p class="nums"><b>187</b> человек · <b>73</b> семьи · <b>14</b> поколений прямой линии · <b>41</b> портрет</p>
+  <div class="go2">
+    <a href="vselennaya.html"><b>Вселенная рода</b><span>Всё древо на одном холсте. Нажмите на любого человека, и откроется его карточка.</span></a>
+    <a href="drevo.html"><b>Древо по поколениям</b><span>Прямая линия от Дейенерис к Эйериону, поколение за поколением.</span></a>
+  </div>
+</section>
+
+<section class="hero place" id="mesto">
+  <span class="tin">Место</span>
+  <h2>Драконий Камень</h2>
+  <figure><img src="img/place-mesto-drakoniy-kamen.jpg" alt="Драконий Камень с моря — художественный образ"><figcaption>Драконий Камень с моря. Художественный образ в манере старинной фотографии. На сайте вашей семьи здесь будут снимки ваших мест.</figcaption></figure>
+  <p>Замок стоит на острове у входа в Черноводный залив, у подножия вулкана Драконья гора. Отсюда Эйегон с сёстрами отправился за Железным троном <span class="badge b-ok">факт</span>. Здесь же в 284 году, в бурю, родилась Дейенерис. <span class="badge b-ok">факт</span></p>
+  <p><a class="more" href="glava-05a.html">Читать главу «Места рода» →</a></p>
+  <div class="cta"><b>Хотите такой сайт о своей семье?</b><p>Соберём его из того, что у вас уже есть: древа и фотографий. Цена — 30 000 ₽. Новый поиск в архивах в неё не входит. Если материалы не разобраны, оценим отдельно. Срок назовём, когда увидим материалы.</p><p>Напишите нам в тот же чат, где получили обзор.</p><p><small>Обзора ещё не было? Начните с обзора родословной: <a href="https://bioha.ru/rod" target="_blank" rel="noopener">bioha.ru/rod</a></small></p></div>
+</section>
+
+<section class="kin" id="kin"><h2>Кто они друг другу?</h2>
+<p>Выберите двух людей из рода — «Вселенная рода» покажет путь между ними и назовёт родство. Если связь держится на догадке, мы это отметим.</p>
 <div class="pairs"><a href="vselennaya.html#path/@I1@/@I2086@">Дейенерис и Джон Сноу</a><a href="vselennaya.html#path/@I1@/@I1002@">Дейенерис и Завоеватель</a><a href="vselennaya.html#path/@I1@/@I2057@">Дейенерис и Роберт Баратеон</a><a href="vselennaya.html#path/@I1054@/@I1052@">Рейенира и Алисента</a><a href="vselennaya.html#path/@I2083@/@I1@">Арья Старк и Дейенерис</a><a href="vselennaya.html#path/@I2015@/@I2011@">Кровавый Ворон и Блэкфайр</a></div>
 <form onsubmit="var a=this.a.value,b=this.b.value;if(a&&b&&a!==b)location.href='vselennaya.html#path/'+a+'/'+b;return false">
 <select name="a" aria-label="Первый человек"><option value="">Кто…</option><option value="@I1019@">Алисанна Таргариен</option><option value="@I1052@">Алисента Хайтауэр</option><option value="@I2083@">Арья Старк</option><option value="@I2001@">Бейелор I Таргариен</option><option value="@I2079@">Бенджен Старк</option><option value="@I2084@">Бран Старк</option><option value="@I2015@">Бринден Риверс</option><option value="@I1046@">Визерис I Таргариен</option><option value="@I2067@">Визерис Таргариен</option><option value="@I1003@">Висенья Таргариен</option><option value="@I2011@">Дейемон I Блэкфайр</option><option value="@I1@">Дейенерис Таргариен</option><option value="@I1047@">Деймон Таргариен</option><option value="@I1018@">Джейехерис I Таргариен</option><option value="@I2086@">Джон Сноу</option><option value="@I2071@">Дрого</option><option value="@I2080@">Кейтилин Талли</option><option value="@I1043@">Корлис Веларион</option><option value="@I2078@">Лианна Старк</option><option value="@I1009@">Мейегор I Таргариен</option><option value="@I2062@">Рейегар Таргариен</option><option value="@I3@">Рейелла Таргариен</option><option value="@I1054@">Рейенира Таргариен</option><option value="@I1041@">Рейенис Таргариен</option><option value="@I1004@">Рейенис Таргариен</option><option value="@I2059@">Ренли Баратеон</option><option value="@I2085@">Рикон Старк</option><option value="@I2081@">Робб Старк</option><option value="@I2057@">Роберт I Баратеон</option><option value="@I2082@">Санса Старк</option><option value="@I2058@">Станнис Баратеон</option><option value="@I1057@">Хелейна Таргариен</option><option value="@I2061@">Ширен Баратеон</option><option value="@I2077@">Эддард Старк</option><option value="@I1002@">Эйегон I Таргариен</option><option value="@I1056@">Эйегон II Таргариен</option><option value="@I2044@">Эйегон V Таргариен</option><option value="@I2@">Эйерис II Таргариен</option><option value="@I2043@">Эймон Таргариен</option><option value="@I1058@">Эймонд Таргариен</option><option value="@I2068@">Элия Мартелл</option></select>
 <select name="b" aria-label="Второй человек"><option value="">…и с кем</option><option value="@I1019@">Алисанна Таргариен</option><option value="@I1052@">Алисента Хайтауэр</option><option value="@I2083@">Арья Старк</option><option value="@I2001@">Бейелор I Таргариен</option><option value="@I2079@">Бенджен Старк</option><option value="@I2084@">Бран Старк</option><option value="@I2015@">Бринден Риверс</option><option value="@I1046@">Визерис I Таргариен</option><option value="@I2067@">Визерис Таргариен</option><option value="@I1003@">Висенья Таргариен</option><option value="@I2011@">Дейемон I Блэкфайр</option><option value="@I1@">Дейенерис Таргариен</option><option value="@I1047@">Деймон Таргариен</option><option value="@I1018@">Джейехерис I Таргариен</option><option value="@I2086@">Джон Сноу</option><option value="@I2071@">Дрого</option><option value="@I2080@">Кейтилин Талли</option><option value="@I1043@">Корлис Веларион</option><option value="@I2078@">Лианна Старк</option><option value="@I1009@">Мейегор I Таргариен</option><option value="@I2062@">Рейегар Таргариен</option><option value="@I3@">Рейелла Таргариен</option><option value="@I1054@">Рейенира Таргариен</option><option value="@I1041@">Рейенис Таргариен</option><option value="@I1004@">Рейенис Таргариен</option><option value="@I2059@">Ренли Баратеон</option><option value="@I2085@">Рикон Старк</option><option value="@I2081@">Робб Старк</option><option value="@I2057@">Роберт I Баратеон</option><option value="@I2082@">Санса Старк</option><option value="@I2058@">Станнис Баратеон</option><option value="@I1057@">Хелейна Таргариен</option><option value="@I2061@">Ширен Баратеон</option><option value="@I2077@">Эддард Старк</option><option value="@I1002@">Эйегон I Таргариен</option><option value="@I1056@">Эйегон II Таргариен</option><option value="@I2044@">Эйегон V Таргариен</option><option value="@I2@">Эйерис II Таргариен</option><option value="@I2043@">Эймон Таргариен</option><option value="@I1058@">Эймонд Таргариен</option><option value="@I2068@">Элия Мартелл</option></select>
-<button type="submit">Показать родство</button></form>
-<p class="eggs">🥚 В книге спрятаны семь драконьих яиц. Найдено: <b>0</b> из 7. Соберёте все — откроется скрытая глава.</p></section><div class="coverwrap"><section><span class="tin">Оглавление</span><div class="tiles"><a class="tile uni" href="vselennaya.html"><b>Вселенная рода</b><span>Всё древо на одном холсте. Нажмите на любого — откроется его карточка с фото и историей.</span><i>Открыть →</i></a><a class="tile" href="glava-00.html"><b>Посвящение</b><span>Демонстрационный пример «Семейного архива»</span></a><a class="tile" href="glava-01.html"><b>Кровь дракона — коротко</b><span>Пятнадцать поколений: от лорда Драконьего Камня до Матери драконов</span></a><a class="tile" href="glava-02.html"><b>Завоеватели и Миротворец</b><span>Первый век династии: 1–103 годы от Завоевания</span></a><a class="tile" href="glava-03.html"><b>Пляска драконов</b><span>Война внутри семьи: 129–131 годы</span></a><a class="tile" href="glava-04.html"><b>Великие бастарды</b><span>Дети Эйегона IV и восстания Блэкфайров: 157–260 годы</span></a><a class="tile" href="glava-05.html"><b>От Эгга до Летнего Замка</b><span>Король, которого никто не ждал: 209–262 годы</span></a><a class="tile" href="glava-05a.html"><b>Места рода</b><span>Где жила ваша семья: от Валирии до Миэрина</span></a><a class="tile" href="glava-05b.html"><b>Хроника — род и эпоха</b><span>Ваша семья на фоне истории королевства — год за годом</span></a><a class="tile" href="glava-06.html"><b>Ваша линия</b><span>Родители, братья и вы: 262–300 годы</span></a><a class="tile" href="glava-07.html"><b>Загадки рода</b><span>Где хроники молчат или спорят</span></a><a class="tile" href="glava-07a.html"><b>Интересные факты и любопытные гипотезы</b><span>Совпадения, рекорды и догадки, собранные по всей книге</span></a><a class="tile" href="glava-08.html"><b>Что пока скрыто — второй том</b><span>Открытые вопросы рода: что неизвестно, почему и где может лежать ответ</span></a><a class="tile" href="glava-09.html"><b>Как читать документ</b><span>Четыре источника рода: что в них сказано и что из этого следует</span></a><a class="tile" href="glava-10.html"><b>Словарик</b><span>Слова Вестероса: титулы, обычаи и названия — коротко и с источником</span></a><a class="tile" href="litsa.html"><b>Лица рода</b><span></span></a></div></section>
+<button type="submit">Показать родство</button></form></section><div class="coverwrap"><section id="oglavlenie"><span class="tin">Оглавление</span><div class="grp"><h3>Древо и люди</h3><div class="tiles"><a class="tile uni" href="vselennaya.html"><b>Вселенная рода</b><span>Всё древо на одном холсте. Нажмите на любого человека, и откроется его карточка.</span><i>Открыть →</i></a><a class="tile" href="drevo.html"><b>Древо по поколениям</b><span>Прямая линия от Дейенерис к Эйериону, поколение за поколением.</span></a><a class="tile" href="litsa.html"><b>Лица рода</b><span>Портреты родни по ветвям: сорок один человек.</span></a></div></div><div class="grp"><h3>История рода</h3><div class="tiles"><a class="tile" href="glava-01.html"><b>Кровь дракона — коротко</b><span>Четырнадцать поколений: от лорда Драконьего Камня до Матери драконов</span></a><a class="tile" href="glava-02.html"><b>Завоеватели и Миротворец</b><span>Первый век династии: 1–103 годы от Завоевания</span></a><a class="tile" href="glava-03.html"><b>Пляска драконов</b><span>Война внутри семьи: 129–131 годы</span></a><a class="tile" href="glava-04.html"><b>Великие бастарды</b><span>Дети Эйегона IV и восстания Блэкфайров: 157–260 годы</span></a><a class="tile" href="glava-05.html"><b>От Эгга до Летнего Замка</b><span>Король, которого никто не ждал: 209–262 годы</span></a><a class="tile" href="glava-06.html"><b>Ваша линия</b><span>Родители, братья и вы: 262–300 годы</span></a><a class="tile" href="glava-07.html"><b>Загадки рода</b><span>Где хроники молчат или спорят</span></a><a class="tile" href="glava-07a.html"><b>Интересные факты и любопытные гипотезы</b><span>Совпадения, рекорды и догадки, собранные по всей книге</span></a></div></div><div class="grp"><h3>Места и время</h3><div class="tiles"><a class="tile" href="glava-05a.html"><b>Места рода</b><span>Где жила ваша семья: от Валирии до Миэрина</span></a><a class="tile" href="glava-05b.html"><b>Хроника — род и эпоха</b><span>Ваша семья на фоне истории королевства — год за годом</span></a></div></div><details class="grp"><summary>Ещё: посвящение, словарик, как читать документ</summary><div class="tiles"><a class="tile" href="glava-00.html"><b>Посвящение</b><span>Демонстрационный пример «Семейного архива»</span></a><a class="tile" href="glava-08.html"><b>Что пока скрыто — второй том</b><span>Открытые вопросы рода: что неизвестно, почему и где может лежать ответ</span></a><a class="tile" href="glava-09.html"><b>Как читать документ</b><span>Четыре источника рода: что в них сказано и что из этого следует</span></a><a class="tile" href="glava-10.html"><b>Словарик</b><span>Слова Вестероса: титулы, обычаи и названия — коротко и с источником</span></a></div></details></section>
 <footer><a href="https://bioha.ru/">Семейный архив · демонстрационный пример по книгам Дж. Мартина, не связан с правообладателями · bioha.ru</a></footer></div>
 <script id="demo-eng-js">(function(){
 /* ДЕМО 02.12.2026 — прогресс чтения, «новое», семь яиц. Только localStorage: без аккаунтов и счётчиков. */

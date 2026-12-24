@@ -390,7 +390,7 @@ main figure img[src*="portret"], main figure img[src*="gerb"]{max-width:340px;wi
 #lb.big img{max-width:none;max-height:none;cursor:zoom-out}
 #lb .x{position:fixed;top:10px;right:10px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:26px;line-height:46px;z-index:201}
 #lb .hint{position:fixed;left:0;right:0;bottom:12px;text-align:center;color:#cfd3d8;font:13px "PT Sans Narrow",sans-serif;pointer-events:none}
-@media (max-width:979px){
+@media screen and (max-width:979px){  /* screen: иначе правила телефона ломают печать A4 (794 px) — 02.12.2026 */
   body{padding-bottom:64px}
   .mbar{display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:60;padding:8px 14px;background:var(--ground);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.06)}
   .mbar .mhome{flex:1;font:400 18px Oswald,"Arial Narrow",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -482,3 +482,133 @@ a.gl:hover{color:var(--accent);border-bottom-style:solid}
 .sx-k-line{border-top-color:var(--accent);border-top-width:3px}
 @media (max-width:640px){.rschema svg.sx{max-width:none}}
 @media print{.rschema{overflow:visible;page-break-inside:avoid;break-inside:avoid}.rschema svg.sx{max-height:150mm;width:auto;max-width:100%}}
+
+/* ДЕМО 24.12.2026 */
+
+
+:root, :root[data-theme="dark"], :root:not([data-theme="light"]){
+  --ground:#F2ECDF; --surface:#FBF8F1; --sunk:#E7DFCD; --sunk2:#DDD3BD;
+  --ink:#1B232C; --ink-2:#3E4A56; --muted:#4F5A64;
+  --rule:#C9BFA9; --rule-soft:#DDD5C2;
+  --accent:#3F6B4E; --accent-soft:#7FA08A;
+  --ok:#3F6B4E; --warn:#9A5B22;
+  --green:#2F5240; --green2:#3F6B4E; --cu:#9A5B22; --card:#FBF8F1;
+  --shadow:0 1px 6px rgba(27,35,44,.10);
+}
+html{color-scheme:light}
+.b-no{color:var(--cu)}
+.badge{font-size:11.5px;padding:2px 7px 1px;margin-left:5px}
+
+
+h2{text-transform:none;font-weight:500;letter-spacing:.01em}
+h3{font-weight:500}
+.chapter h1{text-transform:none;font-weight:600;letter-spacing:.01em;font-size:clamp(32px,6vw,56px)}
+.tin{background:none;color:var(--green2);box-shadow:none;padding:0;font-weight:400;letter-spacing:.09em;font-size:13px}
+.eyebrow{letter-spacing:.09em;font-size:13px}
+
+
+.board{background:var(--ground)}
+.board-in{padding:22px 24px 0;border-top:6px double var(--green2)}
+.board h1{font-size:clamp(40px,8vw,84px);margin-top:10px}
+.board h1 .thin{font-size:.36em;letter-spacing:.04em;text-transform:none;font-weight:400;margin-top:12px;line-height:1.3}
+.board .lede{font-size:18px;max-width:58ch;margin:16px 0 0;color:var(--ink-2)}
+.hero{max-width:1180px;margin:0 auto;padding:34px 24px 0}
+.hero h2{margin:6px 0 14px;font-size:clamp(26px,3.6vw,36px);line-height:1.2}
+.hero p{max-width:62ch}
+.who{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start}
+.who figure{margin:0;max-width:300px}
+.who figure img{width:100%;display:block;border:1px solid var(--rule)}
+@media (min-width:700px){.who{grid-template-columns:260px minmax(0,1fr);gap:30px}}
+.facts{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--rule)}
+.facts li{padding:11px 0;border-bottom:1px solid var(--rule-soft)}
+.more{font:700 16px "PT Sans Narrow",sans-serif;color:var(--green2)}
+.note{font:14px/1.45 "PT Sans Narrow",sans-serif;color:var(--muted)}
+
+
+.mt{display:flex;flex-direction:column;align-items:center;gap:0;margin:8px 0 14px;max-width:560px}
+.mt .row{display:flex;gap:12px;justify-content:center;width:100%}
+.mt a{flex:1;max-width:240px;display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:10px 12px;text-align:center;font:500 18px/1.2 Oswald,"Arial Narrow",sans-serif}
+.mt a small{display:block;font:400 13.5px/1.3 "PT Sans Narrow",sans-serif;color:var(--muted);margin-top:3px}
+.mt a.me{background:var(--ink);color:#F7F2E6;border-color:var(--ink)}
+.mt a.me small{color:#C9CFD4}
+.mt .j{width:1px;height:16px;background:var(--green2)}
+.mt .cap{font:14px/1.4 "PT Sans Narrow",sans-serif;color:var(--muted);text-align:center;margin:0 0 2px}
+.nums{font:15px/1.5 "PT Sans Narrow",sans-serif;color:var(--ink-2);margin:0 0 16px}
+.nums b{font:500 20px Oswald,"Arial Narrow",sans-serif;color:var(--ink)}
+.go2{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;max-width:560px}
+@media (min-width:560px){.go2{grid-template-columns:1fr 1fr}}
+.go2 a{display:block;text-decoration:none;background:var(--green);color:#F7F2E6;padding:16px 18px;border-radius:3px}
+.go2 a b{display:block;font:500 22px/1.15 Oswald,"Arial Narrow",sans-serif}
+.go2 a span{display:block;font:14.5px/1.35 "PT Sans Narrow",sans-serif;color:#DCE5DD;margin-top:4px}
+.place figure{margin:0 0 14px;max-width:760px}
+.place figure img{width:100%;display:block;border:1px solid var(--rule)}
+
+
+.cta{margin:30px 0 8px;padding:18px 20px;border-radius:3px;background:var(--green);color:#F7F2E6;border:0;max-width:62ch}
+.cta b{display:block;font:500 22px/1.2 Oswald,"Arial Narrow",sans-serif;margin-bottom:6px}
+.cta p{margin:0 0 6px;color:#F7F2E6;max-width:none}
+.cta p:last-child{margin:0}
+.cta small{font:14px/1.4 "PT Sans Narrow",sans-serif;color:#DCE5DD}
+.cta a{color:#F7F2E6}
+
+
+.kin{border-radius:3px;background:var(--card);border:1px solid var(--rule);box-shadow:none;margin:34px auto 6px}
+.kin h2{text-transform:none;font-weight:500;font-size:26px;letter-spacing:.01em}
+.kin .pairs a{border-radius:3px;border-color:var(--rule);background:#fff;color:var(--ink)}
+.kin .pairs a:hover{background:var(--green);color:#fff}
+.kin select{border-radius:3px;border-color:var(--rule)}
+.kin button,.eggm a.go{background:var(--green);box-shadow:none;border-radius:3px}
+.prog i s{background:var(--green2)}
+.toc a.rd::after,.tiles a.rd b::after{color:var(--green2)}
+.toc a.nw::after,.tiles a.nw b::after{color:var(--cu)}
+#eggc{background:var(--ink);border-radius:3px}
+.eggm div{border-radius:4px}
+
+
+.grp{margin:26px 0 0}
+.grp h3{margin:0 0 4px;font-size:22px}
+.grp .tiles{margin:12px 0 0}
+.tile{background:var(--card);box-shadow:none;border-radius:3px}
+.tile b{font-weight:500}
+details.grp summary{cursor:pointer;font:500 22px/1.3 Oswald,"Arial Narrow",sans-serif;list-style:none;padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+details.grp summary::-webkit-details-marker{display:none}
+details.grp summary::after{content:" ▾";color:var(--muted)}
+details.grp[open] summary::after{content:" ▴"}
+
+
+.tiles .tile.uni,.toc a.uni{background:var(--green);color:#F7F2E6;border:0;border-radius:3px;box-shadow:none;transform:none}
+.tiles .tile.uni:hover,.toc a.uni:hover{transform:none;box-shadow:none;background:#274636}
+.tiles .tile.uni b{color:#F7F2E6;letter-spacing:.01em;font-size:28px}
+.tiles .tile.uni span,.toc a.uni span{color:#DCE5DD}
+.tiles .tile.uni i{color:#F7F2E6}
+.tiles .tile.uni{grid-column:auto;grid-row:auto;padding:20px 22px}
+.toc a.dv{display:block;margin:-6px 0 14px;padding:10px 14px;border:1px solid var(--green2);border-radius:3px;color:var(--green);text-align:right;font:500 16px Oswald,"Arial Narrow",sans-serif}
+
+
+.faces figcaption{font-size:14px}
+.faces figcaption b{font-size:15.5px}
+
+
+.rhint{display:none}
+@media screen and (max-width:640px){
+  .rhint{display:block;font:14px "PT Sans Narrow",sans-serif;color:var(--muted);margin:22px 0 -22px}
+  .rschema{border-left:1px solid var(--rule);border-right:1px solid var(--rule);background:var(--card);padding:6px 0}
+}
+@media screen and (max-width:979px){
+  .mbar{background:var(--ground)}
+  .mbar .muni{background:var(--green);box-shadow:none;border-radius:3px;font-size:14px;padding:9px 9px}
+  .mbar .mdv{font:700 14px "PT Sans Narrow",sans-serif;color:var(--green);text-decoration:none;padding:8px 9px;border:1px solid var(--green2);border-radius:3px}
+  .mbar .mtoc{border-radius:3px;padding:9px 9px;font-size:14px}
+  .mbar{gap:6px;padding:8px 12px}
+  .bbar a{border-radius:3px}
+  .secs,.tblwrap tr{border-radius:3px;background:var(--card)}
+  .board-in{padding:16px 18px 0}
+  .board h1 .thin{font-size:.42em}
+  .board .lede{font-size:17px}
+  .hero{padding:28px 18px 0}
+  .coverwrap,.kin{padding-left:18px;padding-right:18px}
+  .kin{margin-left:18px;margin-right:18px;padding:18px 16px}
+  .who figure{max-width:220px}
+  .mt a{font-size:16.5px;padding:9px 8px}
+  .badge{font-size:11.5px}
+}

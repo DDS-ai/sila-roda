@@ -2,25 +2,22 @@
 <title>Лица рода — Кровь дракона</title>
 <link rel="stylesheet" href="style.css">
 <style id="demo-eng">
-/* ДЕМО 02.12.2026 — вовлечение (демо_вовлечение.py) */
-.kin{max-width:1180px;margin:28px auto 6px;padding:22px 24px;border-radius:14px;background:#fbf8f1;border:1px solid var(--rule,#d8cfbf);box-shadow:0 8px 22px rgba(46,42,36,.08)}
-.kin h2{font:400 28px Oswald,"Arial Narrow",sans-serif;letter-spacing:.03em;margin:0 0 4px;text-transform:uppercase}
+/* ДЕМО 02.12.2026 — вовлечение (демо_вовлечение.py); 24.12.2026 — цвета и формы по стандарту обзора */
+.kin{max-width:1180px;margin:34px auto 6px;padding:22px 24px;border-radius:3px;background:#fbf8f1;border:1px solid var(--rule,#d8cfbf)}
+.kin h2{font:500 26px Oswald,"Arial Narrow",sans-serif;letter-spacing:.01em;margin:0 0 4px}
 .kin p{margin:0 0 12px;color:var(--ink-2,#4a443b)}
 .kin .pairs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.kin .pairs a{font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;border:1px solid #c9bda8;color:#2e2a24;text-decoration:none;background:#fff}
-.kin .pairs a:hover{background:#2e2a24;color:#fff}
+.kin .pairs a{font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:3px;border:1px solid #c9bda8;color:#2e2a24;text-decoration:none;background:#fff}
+.kin .pairs a:hover{background:#2F5240;color:#fff}
 .kin form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.kin select{font:16px "PT Sans Narrow",sans-serif;padding:9px 10px;border-radius:9px;border:1px solid #c9bda8;background:#fff;max-width:100%}
-.kin button,.cta a,.eggm a.go{font:700 16px "PT Sans Narrow",sans-serif;padding:10px 16px;border-radius:10px;border:0;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;
-  background:radial-gradient(120% 140% at 85% 10%,#3d5a78 0%,#1d2b3c 60%,#121a24 100%);box-shadow:0 2px 0 #0b1118,0 8px 18px rgba(18,26,36,.25)}
-.kin .eggs{margin-top:14px;font:15px "PT Sans Narrow",sans-serif;color:#8A5A2B}
-.cta{margin:34px 0 10px;padding:18px 20px;border-radius:12px;background:#f3ecdd;border-left:4px solid #8A5A2B}
-.cta p{margin:0 0 10px}
+.kin select{font:16px "PT Sans Narrow",sans-serif;padding:9px 10px;border-radius:3px;border:1px solid #c9bda8;background:#fff;max-width:100%}
+.kin button,.eggm a.go{font:700 16px "PT Sans Narrow",sans-serif;padding:10px 16px;border-radius:3px;border:0;color:#fff;cursor:pointer;text-decoration:none;display:inline-block;background:#2F5240}
+/* призыв (.cta) — в _демо-стиль.css: текст без кнопки, 24.12.2026 */
 .egg{display:inline-block;width:26px;height:30px;margin:0 4px;vertical-align:-6px;border:0;padding:0;cursor:pointer;background:transparent;opacity:.82;transition:transform .2s,opacity .2s}
 .egg img{width:100%;height:100%;object-fit:contain;filter:sepia(.35) drop-shadow(0 1px 2px rgba(0,0,0,.25))}
 .egg:hover{transform:rotate(-12deg) scale(1.15);opacity:1}
 .egg.got{opacity:.28;cursor:default;transform:none}
-#eggc{position:fixed;left:14px;bottom:14px;z-index:90;display:none;font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:999px;background:#2e2a24;color:#f4f1e8;box-shadow:0 6px 16px rgba(0,0,0,.25);text-decoration:none}
+#eggc{position:fixed;left:14px;bottom:14px;z-index:90;display:none;font:700 15px "PT Sans Narrow",sans-serif;padding:8px 12px;border-radius:3px;background:#1B232C;color:#f4f1e8;box-shadow:0 6px 16px rgba(0,0,0,.25);text-decoration:none}
 #eggc.on{display:block}
 .eggm{position:fixed;inset:0;z-index:210;background:rgba(18,16,12,.6);display:flex;align-items:center;justify-content:center;padding:16px}
 .eggm div{max-width:440px;background:#fbf8f1;border-radius:14px;padding:22px 22px 18px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)}
@@ -29,13 +26,14 @@
 .eggm button.x{margin-top:12px;background:none;border:0;color:#6b6357;font:15px "PT Sans Narrow",sans-serif;cursor:pointer}
 .prog{margin:2px 0 12px;font:13px "PT Sans Narrow",sans-serif;color:#6b6357}
 .prog i{display:block;height:4px;border-radius:2px;background:#e6dccb;margin-top:4px;overflow:hidden}
-.prog i s{display:block;height:100%;background:#8A5A2B;width:0}
-.toc a.rd::after,.tiles a.rd b::after{content:" ✓";color:#8A5A2B;font-weight:700}
-.toc a.nw::after,.tiles a.nw b::after{content:" · новое";color:#b0472e;font:700 12px "PT Sans Narrow",sans-serif}
+.prog i s{display:block;height:100%;background:#3F6B4E;width:0}
+.toc a.rd::after,.tiles a.rd b::after{content:" ✓";color:#3F6B4E;font-weight:700}
+.toc a.nw::after,.tiles a.nw b::after{content:" · новое";color:#9A5B22;font:700 12px "PT Sans Narrow",sans-serif}
 @media (max-width:979px){#eggc{bottom:74px}}
-</style></head><body><header class="mbar"><a class="mhome" href="index.html">Кровь дракона</a><a class="muni" href="vselennaya.html">Вселенная</a><button class="mtoc" type="button">☰ Главы</button></header>
+</style></head><body><header class="mbar"><a class="mhome" href="index.html">Кровь дракона</a><a class="muni" href="vselennaya.html">Вселенная</a><a class="mdv" href="drevo.html">Древо</a><button class="mtoc" type="button">☰ Главы</button></header>
 <div class="site"><nav class="toc"><a class="home" href="index.html">Кровь дракона</a>
 <a class="uni" href="vselennaya.html"><b>Вселенная рода</b><span>древо — открыть и путешествовать</span></a>
+<a class="dv" href="drevo.html">Древо по поколениям</a>
 <a href="glava-00.html">Посвящение</a>
 <a href="glava-01.html">Кровь дракона — коротко</a>
 <a href="glava-02.html">Завоеватели и Миротворец</a>
@@ -56,62 +54,62 @@
   <div class="col"><p>Портреты — художественные образы, нарисованные для этого примера в одном стиле по описаниям из книг. Это не кадры сериалов и не изображения актёров. В книге для вашей семьи здесь будут настоящие фотографии родных с подписью, откуда каждый снимок.</p><button class="egg" type="button" data-egg="7" title="Драконье яйцо" aria-label="Драконье яйцо"><img src="img/yaytso-ikonka.png" alt=""></button></div>
   <h3>Завоеватели и Миротворец</h3>
   <div class="faces">
-    <figure><img src="img/портрет-эйегон-1.jpg" alt="Эйегон Таргариен"><figcaption><b>Эйегон Таргариен</b>Эйегон Завоеватель · ?–37<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-висенья.jpg" alt="Висенья Таргариен"><figcaption><b>Висенья Таргариен</b>?–44<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-рейенис-сестра.jpg" alt="Рейенис Таргариен"><figcaption><b>Рейенис Таргариен</b>?–10<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-джейехерис-1.jpg" alt="Джейехерис Таргариен"><figcaption><b>Джейехерис Таргариен</b>Джейехерис Миротворец · 34–103<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-алисанна.jpg" alt="Алисанна Таргариен"><figcaption><b>Алисанна Таргариен</b>Алисанна Добрая · 36–100<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-мейегор.jpg" alt="Мейегор I Таргариен"><figcaption><b>Мейегор I Таргариен</b>Мейегор Жестокий · 12–48<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
+    <figure><img src="img/портрет-эйегон-1.jpg" alt="Эйегон Таргариен"><figcaption><b>Эйегон Таргариен</b>Эйегон Завоеватель · ?–37</figcaption></figure>
+    <figure><img src="img/портрет-висенья.jpg" alt="Висенья Таргариен"><figcaption><b>Висенья Таргариен</b>?–44</figcaption></figure>
+    <figure><img src="img/портрет-рейенис-сестра.jpg" alt="Рейенис Таргариен"><figcaption><b>Рейенис Таргариен</b>?–10</figcaption></figure>
+    <figure><img src="img/портрет-джейехерис-1.jpg" alt="Джейехерис Таргариен"><figcaption><b>Джейехерис Таргариен</b>Джейехерис Миротворец · 34–103</figcaption></figure>
+    <figure><img src="img/портрет-алисанна.jpg" alt="Алисанна Таргариен"><figcaption><b>Алисанна Таргариен</b>Алисанна Добрая · 36–100</figcaption></figure>
+    <figure><img src="img/портрет-мейегор.jpg" alt="Мейегор I Таргариен"><figcaption><b>Мейегор I Таргариен</b>Мейегор Жестокий · 12–48</figcaption></figure>
   </div>
   <h3>Пляска драконов</h3>
   <div class="faces">
-    <figure><img src="img/портрет-визерис-1.jpg" alt="Визерис Таргариен"><figcaption><b>Визерис Таргариен</b>77–129<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-рейенира.jpg" alt="Рейенира Таргариен"><figcaption><b>Рейенира Таргариен</b>Отрада Королевства · 97–130<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-деймон.jpg" alt="Деймон Таргариен"><figcaption><b>Деймон Таргариен</b>Порочный принц · 81–130<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-алисента.jpg" alt="Алисента Хайтауэр"><figcaption><b>Алисента Хайтауэр</b>88–133<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-эйегон-2.jpg" alt="Эйегон Таргариен"><figcaption><b>Эйегон Таргариен</b>107–131<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-корлис.jpg" alt="Корлис Веларион"><figcaption><b>Корлис Веларион</b>Морской Змей · 53–132<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-рейенис-королева.jpg" alt="Рейенис Таргариен"><figcaption><b>Рейенис Таргариен</b>Королева, которой не было · 74–129<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-эймонд.jpg" alt="Эймонд Таргариен"><figcaption><b>Эймонд Таргариен</b>Эймонд Одноглазый · 110–130<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-хелейна.jpg" alt="Хелейна Таргариен"><figcaption><b>Хелейна Таргариен</b>109–130<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
+    <figure><img src="img/портрет-визерис-1.jpg" alt="Визерис Таргариен"><figcaption><b>Визерис Таргариен</b>77–129</figcaption></figure>
+    <figure><img src="img/портрет-рейенира.jpg" alt="Рейенира Таргариен"><figcaption><b>Рейенира Таргариен</b>Отрада Королевства · 97–130</figcaption></figure>
+    <figure><img src="img/портрет-деймон.jpg" alt="Деймон Таргариен"><figcaption><b>Деймон Таргариен</b>Порочный принц · 81–130</figcaption></figure>
+    <figure><img src="img/портрет-алисента.jpg" alt="Алисента Хайтауэр"><figcaption><b>Алисента Хайтауэр</b>88–133</figcaption></figure>
+    <figure><img src="img/портрет-эйегон-2.jpg" alt="Эйегон Таргариен"><figcaption><b>Эйегон Таргариен</b>107–131</figcaption></figure>
+    <figure><img src="img/портрет-корлис.jpg" alt="Корлис Веларион"><figcaption><b>Корлис Веларион</b>Морской Змей · 53–132</figcaption></figure>
+    <figure><img src="img/портрет-рейенис-королева.jpg" alt="Рейенис Таргариен"><figcaption><b>Рейенис Таргариен</b>Королева, которой не было · 74–129</figcaption></figure>
+    <figure><img src="img/портрет-эймонд.jpg" alt="Эймонд Таргариен"><figcaption><b>Эймонд Таргариен</b>Эймонд Одноглазый · 110–130</figcaption></figure>
+    <figure><img src="img/портрет-хелейна.jpg" alt="Хелейна Таргариен"><figcaption><b>Хелейна Таргариен</b>109–130</figcaption></figure>
   </div>
   <h3>Великие бастарды и короли после Пляски</h3>
   <div class="faces">
-    <figure><img src="img/портрет-бейелор.jpg" alt="Бейелор I Таргариен"><figcaption><b>Бейелор I Таргариен</b>Бейелор Благословенный · ок. 144–171<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-дейемон-блэкфайр.jpg" alt="Дейемон I Блэкфайр"><figcaption><b>Дейемон I Блэкфайр</b>Дейемон Уотерс · ок. 170–196<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-бринден-риверс.jpg" alt="Бринден Риверс"><figcaption><b>Бринден Риверс</b>Кровавый Ворон · р. 175<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-эйегон-5.jpg" alt="Эйегон V Таргариен"><figcaption><b>Эйегон V Таргариен</b>Эгг · ок. 200–259<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-эймон.jpg" alt="Эймон Таргариен"><figcaption><b>Эймон Таргариен</b>мейстер Эймон · ок. 198–300<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
+    <figure><img src="img/портрет-бейелор.jpg" alt="Бейелор I Таргариен"><figcaption><b>Бейелор I Таргариен</b>Бейелор Благословенный · ок. 144–171</figcaption></figure>
+    <figure><img src="img/портрет-дейемон-блэкфайр.jpg" alt="Дейемон I Блэкфайр"><figcaption><b>Дейемон I Блэкфайр</b>Дейемон Уотерс · ок. 170–196</figcaption></figure>
+    <figure><img src="img/портрет-бринден-риверс.jpg" alt="Бринден Риверс"><figcaption><b>Бринден Риверс</b>Кровавый Ворон · р. 175</figcaption></figure>
+    <figure><img src="img/портрет-эйегон-5.jpg" alt="Эйегон V Таргариен"><figcaption><b>Эйегон V Таргариен</b>Эгг · ок. 200–259</figcaption></figure>
+    <figure><img src="img/портрет-эймон.jpg" alt="Эймон Таргариен"><figcaption><b>Эймон Таргариен</b>мейстер Эймон · ок. 198–300</figcaption></figure>
   </div>
   <h3>Ваша линия и соседние дома</h3>
   <div class="faces">
-    <figure><img src="img/портрет-эйерис-2.jpg" alt="Эйерис II Таргариен"><figcaption><b>Эйерис II Таргариен</b>Безумный Король · ок. 244–283<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-рейелла.jpg" alt="Рейелла Таргариен"><figcaption><b>Рейелла Таргариен</b>р. между 245 и 247 · ум. 284<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-рейегар.jpg" alt="Рейегар Таргариен"><figcaption><b>Рейегар Таргариен</b>259–283<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-визерис-3.jpg" alt="Визерис Таргариен"><figcaption><b>Визерис Таргариен</b>Король-Попрошайка · 276–298<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-дейенерис.jpg" alt="Дейенерис Таргариен"><figcaption><b>Дейенерис Таргариен</b>Дейенерис Бурерождённая · р. 284<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-лианна.jpg" alt="Лианна Старк"><figcaption><b>Лианна Старк</b>р. между 266 и 267 · ум. 283<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-эддард.jpg" alt="Эддард Старк"><figcaption><b>Эддард Старк</b>ок. 263–ок. 299<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-джон.jpg" alt="Джон Сноу"><figcaption><b>Джон Сноу</b>р. ок. 283<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-роберт.jpg" alt="Роберт I Баратеон"><figcaption><b>Роберт I Баратеон</b>262–298<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-дрого.jpg" alt="Дрого"><figcaption><b>Дрого</b>ваш первый муж · ?–298/299<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-элия.jpg" alt="Элия Мартелл"><figcaption><b>Элия Мартелл</b>256/257–283<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
+    <figure><img src="img/портрет-эйерис-2.jpg" alt="Эйерис II Таргариен"><figcaption><b>Эйерис II Таргариен</b>Безумный Король · ок. 244–283</figcaption></figure>
+    <figure><img src="img/портрет-рейелла.jpg" alt="Рейелла Таргариен"><figcaption><b>Рейелла Таргариен</b>р. между 245 и 247 · ум. 284</figcaption></figure>
+    <figure><img src="img/портрет-рейегар.jpg" alt="Рейегар Таргариен"><figcaption><b>Рейегар Таргариен</b>259–283</figcaption></figure>
+    <figure><img src="img/портрет-визерис-3.jpg" alt="Визерис Таргариен"><figcaption><b>Визерис Таргариен</b>Король-Попрошайка · 276–298</figcaption></figure>
+    <figure><img src="img/портрет-дейенерис.jpg" alt="Дейенерис Таргариен"><figcaption><b>Дейенерис Таргариен</b>Дейенерис Бурерождённая · р. 284</figcaption></figure>
+    <figure><img src="img/портрет-лианна.jpg" alt="Лианна Старк"><figcaption><b>Лианна Старк</b>р. между 266 и 267 · ум. 283</figcaption></figure>
+    <figure><img src="img/портрет-эддард.jpg" alt="Эддард Старк"><figcaption><b>Эддард Старк</b>ок. 263–ок. 299</figcaption></figure>
+    <figure><img src="img/портрет-джон.jpg" alt="Джон Сноу"><figcaption><b>Джон Сноу</b>р. ок. 283</figcaption></figure>
+    <figure><img src="img/портрет-роберт.jpg" alt="Роберт I Баратеон"><figcaption><b>Роберт I Баратеон</b>262–298</figcaption></figure>
+    <figure><img src="img/портрет-дрого.jpg" alt="Дрого"><figcaption><b>Дрого</b>ваш первый муж · ?–298/299</figcaption></figure>
+    <figure><img src="img/портрет-элия.jpg" alt="Элия Мартелл"><figcaption><b>Элия Мартелл</b>256/257–283</figcaption></figure>
   </div>
   <h3>Старки Винтерфелла</h3>
   <div class="faces">
-    <figure><img src="img/портрет-кейтилин.jpg" alt="Кейтилин Талли"><figcaption><b>Кейтилин Талли</b>264/265–ок. 299<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-робб.jpg" alt="Робб Старк"><figcaption><b>Робб Старк</b>Король Севера · ок. 283–ок. 299<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-санса.jpg" alt="Санса Старк"><figcaption><b>Санса Старк</b>р. ок. 286<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-арья.jpg" alt="Арья Старк"><figcaption><b>Арья Старк</b>р. ок. 289<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-бран.jpg" alt="Бран Старк"><figcaption><b>Бран Старк</b>р. ок. 290<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-рикон.jpg" alt="Рикон Старк"><figcaption><b>Рикон Старк</b>р. ок. 295<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-бенджен.jpg" alt="Бенджен Старк"><figcaption><b>Бенджен Старк</b>р. после 266<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
+    <figure><img src="img/портрет-кейтилин.jpg" alt="Кейтилин Талли"><figcaption><b>Кейтилин Талли</b>264/265–ок. 299</figcaption></figure>
+    <figure><img src="img/портрет-робб.jpg" alt="Робб Старк"><figcaption><b>Робб Старк</b>Король Севера · ок. 283–ок. 299</figcaption></figure>
+    <figure><img src="img/портрет-санса.jpg" alt="Санса Старк"><figcaption><b>Санса Старк</b>р. ок. 286</figcaption></figure>
+    <figure><img src="img/портрет-арья.jpg" alt="Арья Старк"><figcaption><b>Арья Старк</b>р. ок. 289</figcaption></figure>
+    <figure><img src="img/портрет-бран.jpg" alt="Бран Старк"><figcaption><b>Бран Старк</b>р. ок. 290</figcaption></figure>
+    <figure><img src="img/портрет-рикон.jpg" alt="Рикон Старк"><figcaption><b>Рикон Старк</b>р. ок. 295</figcaption></figure>
+    <figure><img src="img/портрет-бенджен.jpg" alt="Бенджен Старк"><figcaption><b>Бенджен Старк</b>р. после 266</figcaption></figure>
   </div>
   <h3>Баратеоны Штормового Предела</h3>
   <div class="faces">
-    <figure><img src="img/портрет-станнис.jpg" alt="Станнис Баратеон"><figcaption><b>Станнис Баратеон</b>р. 264<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-ренли.jpg" alt="Ренли Баратеон"><figcaption><b>Ренли Баратеон</b>277–299<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
-    <figure><img src="img/портрет-ширен.jpg" alt="Ширен Баратеон"><figcaption><b>Ширен Баратеон</b>р. ок. 289<span class="credit">художественный образ · «Семейный архив»</span></figcaption></figure>
+    <figure><img src="img/портрет-станнис.jpg" alt="Станнис Баратеон"><figcaption><b>Станнис Баратеон</b>р. 264</figcaption></figure>
+    <figure><img src="img/портрет-ренли.jpg" alt="Ренли Баратеон"><figcaption><b>Ренли Баратеон</b>277–299</figcaption></figure>
+    <figure><img src="img/портрет-ширен.jpg" alt="Ширен Баратеон"><figcaption><b>Ширен Баратеон</b>р. ок. 289</figcaption></figure>
   </div>
 
 <footer><a href="https://bioha.ru/">Семейный архив · демонстрационный пример по книгам Дж. Мартина, не связан с правообладателями · bioha.ru</a></footer></main></div><nav class="bbar" aria-label="Листать"><span></span><a class="up" href="#" aria-label="Наверх">↑</a><a href="index.html">Оглавление</a></nav><div id="lb" role="dialog" aria-label="Снимок"><button class="x" type="button" aria-label="Закрыть">×</button><img alt=""><div class="hint">Нажмите на снимок, чтобы увеличить</div></div><script>(function(){
